@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-13T14:35:20.445Z",
+  "permissions": {
+    "accessibility": true,
+    "screenRecording": true
+  },
+  "verified": [
+    "MCP handshake and tools",
+    "background app launch",
+    "AX set_value readback",
+    "AXPress counter readback",
+    "stale snapshot rejection",
+    "tree diff",
+    "coordinate AX hit-test click",
+    "AX text selection and Unicode replacement",
+    "out-of-bounds click rejection",
+    "foreground unchanged"
+  ],
+  "backgroundKeyboardWorked": true,
+  "backgroundSelectAllShortcutWorked": true,
+  "backgroundCoordinateClickWorked": true,
+  "rawBackgroundClickWorked": true,
+  "canvasMouseWorked": true,
+  "canvasDragWorked": true,
+  "canvasWheelWorked": true,
+  "canvasResult": "-  [2] AXStaticText value=\"Canvas clicks: 0 drags: 0 wheels: 0 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27\n+  [2] AXStaticText value=\"Canvas clicks: 2 drags: 1 wheels: 1 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27",
+  "documentScrollWorked": true,
+  "clipboardRestored": true,
+  "coordinateClickMethod": "AXPress.hitTest",
+  "axScrollAction": {
+    "worked": false,
+    "error": "AXScrollDownByPage failed: AXError -25205"
+  },
+  "rawBackgroundMouseDelivery": "Window-tagged raw click verified",
+  "screenshot": {
+    "tested": true,
+    "bytes": 85462,
+    "bounds": {
+      "height": 602,
+      "width": 560,
+      "x": 80,
+      "y": 280
+    },
+    "coordinateSpace": "global screen points, origin at top-left; convert screenshot pixels with bounds",
+    "height": 602,
+    "mimeType": "image/png",
+    "width": 560,
+    "windowId": 2778
+  },
+  "timings": [
+    {
+      "tool": "permissions",
+      "ms": 50,
+      "isError": false
+    },
+    {
+      "tool": "list_apps",
+      "ms": 4,
+      "isError": false
+    },
+    {
+      "tool": "open_app",
+      "ms": 65,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 31,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 33,
+      "isError": false
+    },
+    {
+      "tool": "action",
+      "ms": 4,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 145,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 143,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 30,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 13,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 242,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 206,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 30,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 554,
+      "isError": false
+    },
+    {
+      "tool": "list_apps",
+      "ms": 1,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 13,
+      "isError": false
+    },
+    {
+      "tool": "action",
+      "ms": 4,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 398,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 31,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 355,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 238,
+      "isError": false
+    },
+    {
+      "tool": "list_apps",
+      "ms": 8,
+      "isError": false
+    },
+    {
+      "tool": "get_app_state",
+      "ms": 28,
+      "isError": false
+    },
+    {
+      "tool": "batch",
+      "ms": 14,
+      "isError": true
+    },
+    {
+      "tool": "batch",
+      "ms": 146,
+      "isError": false
+    },
+    {
+      "tool": "screenshot",
+      "ms": 160,
+      "isError": false
+    }
+  ]
+}

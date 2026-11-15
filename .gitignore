@@ -1,0 +1,14 @@
+node_modules/
+build/
+__pycache__/
+.DS_Store
+.mcp.json
+.claude/settings.local.json
+mcp-config.json
+codex-mcp.toml
+open-computer-use-source.zip
+bench/claude-mcp-config.json
+evidence/agent-context.json
+evidence/native-trial-context.json
+evidence/benchmark-fixture-state.json
+evidence/live-*.png

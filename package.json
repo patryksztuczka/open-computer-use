@@ -1,0 +1,23 @@
+{
+  "name": "open-computer-use",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent macOS computer-use MCP using Accessibility and ScreenCaptureKit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node src/server.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "config": "node scripts/config.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "node scripts/live-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

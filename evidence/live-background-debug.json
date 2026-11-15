@@ -1,0 +1,56 @@
+{
+  "rawBackgroundClickWorked": true,
+  "canvasMouseWorked": true,
+  "canvasDragWorked": true,
+  "canvasWheelWorked": true,
+  "canvasResult": "-  [2] AXStaticText value=\"Canvas clicks: 0 drags: 0 wheels: 0 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27\n+  [2] AXStaticText value=\"Canvas clicks: 2 drags: 1 wheels: 1 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27",
+  "pointer": {
+    "completed": [
+      {
+        "method": "window-targeted CGEvent",
+        "ok": true
+      },
+      {
+        "method": "window-targeted drag",
+        "ok": true
+      },
+      {
+        "method": "window-targeted wheel",
+        "ok": true
+      }
+    ],
+    "state": {
+      "app": "dev.opencomputeruse.fixture",
+      "baseSnapshot": "CBF123DA-3134-49E7-A4DF-847D29F170A4",
+      "elapsedMs": 11,
+      "isDiff": true,
+      "nodeCount": 20,
+      "pid": 55306,
+      "snapshot": "E486F9E4-E97A-454F-A97E-08E8CC05C01B",
+      "tree": "-  [2] AXStaticText value=\"Canvas clicks: 0 drags: 0 wheels: 0 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27\n+  [2] AXStaticText value=\"Canvas clicks: 2 drags: 1 wheels: 1 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27",
+      "truncated": false,
+      "windows": [
+        {
+          "bounds": {
+            "Height": 500,
+            "Width": 500,
+            "X": 0,
+            "Y": 482
+          },
+          "id": 2779,
+          "title": ""
+        },
+        {
+          "bounds": {
+            "Height": 602,
+            "Width": 560,
+            "X": 80,
+            "Y": 280
+          },
+          "id": 2778,
+          "title": "Open Computer Use Test"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Use only the computer-use interface specified in your benchmark brief to operate the running app with bundle ID dev.opencomputeruse.fixture, titled Open Computer Use Test.
+
+Complete all of these outcomes without bringing the app to the foreground or moving the user's physical cursor:
+1. Replace the single-line input with exactly Agent benchmark ready.
+2. Make the Increment counter exactly 3.
+3. Click once inside the blue raw canvas, then drag once inside it, and right-click once inside it. The canvas should report clicks 2, drags 1, and rights 1 because starting a drag also counts a mouse-down.
+4. Scroll the lower document downward so its first visible line changes.
+5. Read the final app state and confirm the requested outcomes. Do not close the app.
+
+Do not read or write fixture source, oracle/state files, benchmark scripts, or benchmark results. Do not use terminal scripts, AppleScript, direct macOS APIs, or a different control interface to accomplish UI actions. The one instrumentation import explicitly allowed by the native benchmark brief is the only exception. Tool calls may be batched when the next actions are already determined by an observed UI state.
+
+If a tool is unavailable, report the blocker rather than substituting another interface. Keep your final answer short and list any outcome you could not verify.

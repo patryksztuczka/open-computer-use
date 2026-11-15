@@ -1,0 +1,64 @@
+{
+  "arm": "claude-open",
+  "checks": {
+    "input": false,
+    "counter": false,
+    "canvasClicks": false,
+    "drag": false,
+    "rightClick": false,
+    "scroll": false
+  },
+  "success": false,
+  "actual": {
+    "canvas": {
+      "height": 120,
+      "width": 480,
+      "x": 110,
+      "y": 382
+    },
+    "canvasClicks": 0,
+    "canvasDrags": 0,
+    "canvasRights": 0,
+    "canvasWheels": 0,
+    "count": 0,
+    "input": {
+      "height": 30,
+      "width": 480,
+      "x": 110,
+      "y": 587
+    },
+    "pid": 59472,
+    "scroll": {
+      "height": 160,
+      "width": 480,
+      "x": 110,
+      "y": 702
+    },
+    "scrollY": 0,
+    "text": "initial text",
+    "window": {
+      "height": 602,
+      "width": 560,
+      "x": 80,
+      "y": 280
+    },
+    "windowId": 2844
+  },
+  "desktop": {
+    "samples": 3733,
+    "initialApp": "com.t3tools.t3code",
+    "foregroundChanges": 1,
+    "maxCursorDistance": 0,
+    "episodes": [
+      {
+        "ms": 5045,
+        "app": "com.apple.loginwindow"
+      }
+    ],
+    "currentApp": "com.apple.loginwindow"
+  },
+  "calls": 1,
+  "toolSpanMs": 19,
+  "setupAt": "2026-11-13T14:39:49.700Z",
+  "scoredAt": "2026-11-13T14:41:04.443Z"
+}

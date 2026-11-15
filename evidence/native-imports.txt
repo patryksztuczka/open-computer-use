@@ -1,0 +1,8 @@
+_CGEventGetFlags
+_CGSMainConnectionID
+_CGSessionCopyCurrentDictionary
+_CGShieldingWindowLevel
+_OBJC_CLASS_$_SCScreenshotManager
+_OBJC_CLASS_$_SCShareableContent
+_dlopen
+_dlsym

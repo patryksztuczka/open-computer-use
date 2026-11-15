@@ -1,0 +1,5 @@
+WindowServerEvent
+WindowServerCaptureOptions
+WindowServerSPI
+SetFrontProcessOptions
+Allows "Do All" to submit sensitive tool calls in the background. This is disabled to prevent data leakage by default.

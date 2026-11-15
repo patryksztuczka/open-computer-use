@@ -1,0 +1,2013 @@
+{
+  "reaVersion": "6.9.0",
+  "evidenceId": "ev_081f4bee2ac8d1bcd8b3a540852d5600fa8d7af041b72f2688699c0ca2874f09",
+  "subject": {
+    "name": "SkyComputerUseService",
+    "digest": {
+      "sha256": "1a268283d5a016751ac037dd670d4086534eb1a66d300bdc7c8ca0c7007d4c51"
+    },
+    "local_path": "/Users/patryksztuczka/.codex/computer-use/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService",
+    "format": "mach-o",
+    "architecture": "arm64"
+  },
+  "limitations": [
+    "Imports and exports combine dyld_info and nm; stripped or toolchain-hidden symbols may be absent.",
+    "vtool output is retained as provenance; build metadata is normalized from binary load commands."
+  ],
+  "buildMetadata": {
+    "items": [
+      {
+        "platform": "MACOS",
+        "minimum_os": "14.4",
+        "sdk": "26.1",
+        "tools": [
+          {
+            "name": "LD",
+            "version": "1230.1"
+          }
+        ]
+      }
+    ],
+    "total": 1,
+    "exhaustive": true,
+    "limitations": []
+  },
+  "interestingImports": [
+    {
+      "name": "_dlopen",
+      "runtime_name": "dlopen",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "libSystem"
+    },
+    {
+      "name": "_dlsym",
+      "runtime_name": "dlsym",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "libSystem"
+    },
+    {
+      "name": "_AXUIElementCopyActionDescription",
+      "runtime_name": "AXUIElementCopyActionDescription",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyActionNames",
+      "runtime_name": "AXUIElementCopyActionNames",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyAttributeNames",
+      "runtime_name": "AXUIElementCopyAttributeNames",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyAttributeValue",
+      "runtime_name": "AXUIElementCopyAttributeValue",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyAttributeValues",
+      "runtime_name": "AXUIElementCopyAttributeValues",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyElementAtPosition",
+      "runtime_name": "AXUIElementCopyElementAtPosition",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyMultipleAttributeValues",
+      "runtime_name": "AXUIElementCopyMultipleAttributeValues",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyParameterizedAttributeNames",
+      "runtime_name": "AXUIElementCopyParameterizedAttributeNames",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCopyParameterizedAttributeValue",
+      "runtime_name": "AXUIElementCopyParameterizedAttributeValue",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCreateApplication",
+      "runtime_name": "AXUIElementCreateApplication",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementCreateSystemWide",
+      "runtime_name": "AXUIElementCreateSystemWide",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementGetAttributeValueCount",
+      "runtime_name": "AXUIElementGetAttributeValueCount",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementGetPid",
+      "runtime_name": "AXUIElementGetPid",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementGetTypeID",
+      "runtime_name": "AXUIElementGetTypeID",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementIsAttributeSettable",
+      "runtime_name": "AXUIElementIsAttributeSettable",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementPerformAction",
+      "runtime_name": "AXUIElementPerformAction",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_AXUIElementSetAttributeValue",
+      "runtime_name": "AXUIElementSetAttributeValue",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ApplicationServices"
+    },
+    {
+      "name": "_CGEventGetFlags",
+      "runtime_name": "CGEventGetFlags",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "CoreGraphics"
+    },
+    {
+      "name": "_CGSMainConnectionID",
+      "runtime_name": "CGSMainConnectionID",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "CoreGraphics"
+    },
+    {
+      "name": "_OBJC_CLASS_$_NSXPCListenerEndpoint",
+      "runtime_name": "OBJC_CLASS_$_NSXPCListenerEndpoint",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "Foundation"
+    },
+    {
+      "name": "_OBJC_CLASS_$_NSXPCConnection",
+      "runtime_name": "OBJC_CLASS_$_NSXPCConnection",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "Foundation"
+    },
+    {
+      "name": "_OBJC_CLASS_$_NSXPCInterface",
+      "runtime_name": "OBJC_CLASS_$_NSXPCInterface",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "Foundation"
+    },
+    {
+      "name": "_OBJC_CLASS_$_NSXPCListener",
+      "runtime_name": "OBJC_CLASS_$_NSXPCListener",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "Foundation"
+    },
+    {
+      "name": "_OBJC_CLASS_$_SCShareableContent",
+      "runtime_name": "OBJC_CLASS_$_SCShareableContent",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ScreenCaptureKit"
+    },
+    {
+      "name": "_OBJC_CLASS_$_SCScreenshotManager",
+      "runtime_name": "OBJC_CLASS_$_SCScreenshotManager",
+      "raw_name": null,
+      "name_status": "exact",
+      "addend": null,
+      "address": null,
+      "weak": null,
+      "reexport": null,
+      "source": "ScreenCaptureKit"
+    }
+  ],
+  "interfaceSymbols": [
+    {
+      "address": "0x10006ef5c",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC13updateSkyshot9treeCache16disableAXDiffing14skipScreenshotAC0F7CaptureV20AccessibilitySupport20TransformedUIElementV04TreeH0VSg_S2btYaKF",
+      "demangled": "ComputerUse.ComputerUseAppController.updateSkyshot(treeCache: AccessibilitySupport.TransformedUIElement.TreeCache?, disableAXDiffing: Swift.Bool, skipScreenshot: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture"
+    },
+    {
+      "address": "0x100f3e9f0",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC13updateSkyshot9treeCache16disableAXDiffing14skipScreenshotAC0F7CaptureV20AccessibilitySupport20TransformedUIElementV04TreeH0VSg_S2btYaKFTu",
+      "demangled": "async function pointer to ComputerUse.ComputerUseAppController.updateSkyshot(treeCache: AccessibilitySupport.TransformedUIElement.TreeCache?, disableAXDiffing: Swift.Bool, skipScreenshot: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture"
+    },
+    {
+      "address": "0x100f3eda4",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO4JSON17JSONRepresentableAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : JSON.JSONRepresentable in ComputerUse"
+    },
+    {
+      "address": "0x1011be688",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO4JSON17JSONRepresentableAAWP",
+      "demangled": "protocol witness table for ComputerUse.ComputerUseAppController.KeyboardAction : JSON.JSONRepresentable in ComputerUse"
+    },
+    {
+      "address": "0x100f3ed88",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO4JSON21JSONRepresentableEnumAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : JSON.JSONRepresentableEnum in ComputerUse"
+    },
+    {
+      "address": "0x101272538",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO4JSON21JSONRepresentableEnumAAWP",
+      "demangled": "protocol witness table for ComputerUse.ComputerUseAppController.KeyboardAction : JSON.JSONRepresentableEnum in ComputerUse"
+    },
+    {
+      "address": "0x100082b10",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO8allCasesSayAEGvgZ",
+      "demangled": "static ComputerUse.ComputerUseAppController.KeyboardAction.allCases.getter : [ComputerUse.ComputerUseAppController.KeyboardAction]"
+    },
+    {
+      "address": "0x100f3ef88",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO8allCasesSayAEGvpZMV",
+      "demangled": "property descriptor for static ComputerUse.ComputerUseAppController.KeyboardAction.allCases : [ComputerUse.ComputerUseAppController.KeyboardAction]"
+    },
+    {
+      "address": "0x100082b84",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO8rawValueAESgSS_tcfC",
+      "demangled": "ComputerUse.ComputerUseAppController.KeyboardAction.init(rawValue: Swift.String) -> ComputerUse.ComputerUseAppController.KeyboardAction?"
+    },
+    {
+      "address": "0x100082b3c",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO8rawValueSSvg",
+      "demangled": "ComputerUse.ComputerUseAppController.KeyboardAction.rawValue.getter : Swift.String"
+    },
+    {
+      "address": "0x100f3ef88",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionO8rawValueSSvpMV",
+      "demangled": "property descriptor for ComputerUse.ComputerUseAppController.KeyboardAction.rawValue : Swift.String"
+    },
+    {
+      "address": "0x100089a94",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOMa",
+      "demangled": "type metadata accessor for ComputerUse.ComputerUseAppController.KeyboardAction"
+    },
+    {
+      "address": "0x10104ab5c",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOMn",
+      "demangled": "nominal type descriptor for ComputerUse.ComputerUseAppController.KeyboardAction"
+    },
+    {
+      "address": "0x1011be808",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionON",
+      "demangled": "type metadata for ComputerUse.ComputerUseAppController.KeyboardAction"
+    },
+    {
+      "address": "0x100f3ee60",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOSEAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.Encodable in ComputerUse"
+    },
+    {
+      "address": "0x100f3ebb8",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOSHAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.Hashable in ComputerUse"
+    },
+    {
+      "address": "0x100f3eb90",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOSQAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.Equatable in ComputerUse"
+    },
+    {
+      "address": "0x100f3ee00",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOSYAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.RawRepresentable in ComputerUse"
+    },
+    {
+      "address": "0x100f3ee38",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOSeAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.Decodable in ComputerUse"
+    },
+    {
+      "address": "0x100f3edc8",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC14KeyboardActionOs12CaseIterableAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.ComputerUseAppController.KeyboardAction : Swift.CaseIterable in ComputerUse"
+    },
+    {
+      "address": "0x10007a588",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC21performKeyboardAction_4text8duration17waitForUIToSettle13returnSkyshotAC0O7CaptureVSgAC0fG0O_SSSgs8DurationVSgS2btYaKF",
+      "demangled": "ComputerUse.ComputerUseAppController.performKeyboardAction(_: ComputerUse.ComputerUseAppController.KeyboardAction, text: Swift.String?, duration: Swift.Duration?, waitForUIToSettle: Swift.Bool, returnSkyshot: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture?"
+    },
+    {
+      "address": "0x100f3eab0",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC21performKeyboardAction_4text8duration17waitForUIToSettle13returnSkyshotAC0O7CaptureVSgAC0fG0O_SSSgs8DurationVSgS2btYaKFTu",
+      "demangled": "async function pointer to ComputerUse.ComputerUseAppController.performKeyboardAction(_: ComputerUse.ComputerUseAppController.KeyboardAction, text: Swift.String?, duration: Swift.Duration?, waitForUIToSettle: Swift.Bool, returnSkyshot: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture?"
+    },
+    {
+      "address": "0x10007fb14",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC5click2at4with0E5Count9andDragTo12holdDuration3key13returnSkyshot13animateCursorAC0P7CaptureVSgSaySiGSg_So13CGMouseButtonVSiSo7CGPointVSgs0M0VSgSSSgS2btYaKF",
+      "demangled": "ComputerUse.ComputerUseAppController.click(at: [Swift.Int]?, with: __C.CGMouseButton, clickCount: Swift.Int, andDragTo: __C.CGPoint?, holdDuration: Swift.Duration?, key: Swift.String?, returnSkyshot: Swift.Bool, animateCursor: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture?"
+    },
+    {
+      "address": "0x100f3eae8",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC5click2at4with0E5Count9andDragTo12holdDuration3key13returnSkyshot13animateCursorAC0P7CaptureVSgSaySiGSg_So13CGMouseButtonVSiSo7CGPointVSgs0M0VSgSSSgS2btYaKFTu",
+      "demangled": "async function pointer to ComputerUse.ComputerUseAppController.click(at: [Swift.Int]?, with: __C.CGMouseButton, clickCount: Swift.Int, andDragTo: __C.CGPoint?, holdDuration: Swift.Duration?, key: Swift.String?, returnSkyshot: Swift.Bool, animateCursor: Swift.Bool) async throws -> ComputerUse.ComputerUseAppController.SkyshotCapture?"
+    },
+    {
+      "address": "0x10007e430",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC9moveMouse2to27cursorNextInteractionTimingySaySiGSg_AA0aB6CursorC0lijK0OtYaKF",
+      "demangled": "ComputerUse.ComputerUseAppController.moveMouse(to: [Swift.Int]?, cursorNextInteractionTiming: ComputerUse.ComputerUseCursor.CursorNextInteractionTiming) async throws -> ()"
+    },
+    {
+      "address": "0x100f3ead8",
+      "symbol": "_$s11ComputerUse0aB13AppControllerC9moveMouse2to27cursorNextInteractionTimingySaySiGSg_AA0aB6CursorC0lijK0OtYaKFTu",
+      "demangled": "async function pointer to ComputerUse.ComputerUseAppController.moveMouse(to: [Swift.Int]?, cursorNextInteractionTiming: ComputerUse.ComputerUseCursor.CursorNextInteractionTiming) async throws -> ()"
+    },
+    {
+      "address": "0x1001c1658",
+      "symbol": "_$s11ComputerUse0aB15PIPWindowLookupO13windowElement3pid0E2ID5frame5titleSo14AXUIElementRefaSgs5Int32V_s6UInt32VSo6CGRectVSSSgtFZ",
+      "demangled": "static ComputerUse.ComputerUsePIPWindowLookup.windowElement(pid: Swift.Int32, windowID: Swift.UInt32, frame: __C.CGRect, title: Swift.String?) -> __C.AXUIElementRef?"
+    },
+    {
+      "address": "0x1001c1604",
+      "symbol": "_$s11ComputerUse0aB15PIPWindowLookupO13windowElement3pid0E2IDSo14AXUIElementRefaSgs5Int32V_s6UInt32VtFZ",
+      "demangled": "static ComputerUse.ComputerUsePIPWindowLookup.windowElement(pid: Swift.Int32, windowID: Swift.UInt32) -> __C.AXUIElementRef?"
+    },
+    {
+      "address": "0x10018166c",
+      "symbol": "_$s11ComputerUse0aB16IPCSenderContextV26allowsLockScreenAutoUnlockSbvg",
+      "demangled": "ComputerUse.ComputerUseIPCSenderContext.allowsLockScreenAutoUnlock.getter : Swift.Bool"
+    },
+    {
+      "address": "0x100f457d0",
+      "symbol": "_$s11ComputerUse0aB16IPCSenderContextV26allowsLockScreenAutoUnlockSbvpMV",
+      "demangled": "property descriptor for ComputerUse.ComputerUseIPCSenderContext.allowsLockScreenAutoUnlock : Swift.Bool"
+    },
+    {
+      "address": "0x1000b41b0",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV10screenshot8SlimCore14ScreenshotFileVSgvM",
+      "demangled": "ComputerUse.ComputerUseSkyshotAttachment.screenshot.modify : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x1000b4104",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV10screenshot8SlimCore14ScreenshotFileVSgvg",
+      "demangled": "ComputerUse.ComputerUseSkyshotAttachment.screenshot.getter : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x100f40218",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV10screenshot8SlimCore14ScreenshotFileVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.ComputerUseSkyshotAttachment.screenshot : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x100047aac",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV10screenshot8SlimCore14ScreenshotFileVSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.ComputerUseSkyshotAttachment.screenshot : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x1000b4180",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV10screenshot8SlimCore14ScreenshotFileVSgvs",
+      "demangled": "ComputerUse.ComputerUseSkyshotAttachment.screenshot.setter : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x1000b4298",
+      "symbol": "_$s11ComputerUse0aB17SkyshotAttachmentV4text10screenshot0F16NeededForContext29accessibilityInspectorPayloadACSS_8SlimCore14ScreenshotFileVSgSb0abN0019UIElementRenderTreekL0VSgtcfC",
+      "demangled": "ComputerUse.ComputerUseSkyshotAttachment.init(text: Swift.String, screenshot: SlimCore.ScreenshotFile?, screenshotNeededForContext: Swift.Bool, accessibilityInspectorPayload: ComputerUseCore.UIElementRenderTreeInspectorPayload?) -> ComputerUse.ComputerUseSkyshotAttachment"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse0aB24ForegroundContextMonitorC14observedWindow33_BEDABB696D92706DB87CE5A348159C40LLSo14AXUIElementRefaSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.ComputerUseForegroundContextMonitor.(observedWindow in _BEDABB696D92706DB87CE5A348159C40) : __C.AXUIElementRef?"
+    },
+    {
+      "address": "0x100235640",
+      "symbol": "_$s11ComputerUse15SystemSelectionV21writeScreenshotToFile_3for8encoding8SlimCore0fH0VSo10CGImageRefa_20AccessibilitySupport23FocusedUIElementContextVAG0F8EncodingOtKFZ",
+      "demangled": "static ComputerUse.SystemSelection.writeScreenshotToFile(_: __C.CGImageRef, for: AccessibilitySupport.FocusedUIElementContext, encoding: SlimCore.ScreenshotEncoding) throws -> SlimCore.ScreenshotFile"
+    },
+    {
+      "address": "0x100235ab4",
+      "symbol": "_$s11ComputerUse15SystemSelectionV37updateScreenshotNeededUsingClassifier10screenshotySo10CGImageRefa_tKF",
+      "demangled": "ComputerUse.SystemSelection.updateScreenshotNeededUsingClassifier(screenshot: __C.CGImageRef) throws -> ()"
+    },
+    {
+      "address": "0x100232df8",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV10signposter7context0F4Type17axTreeRootElement26overrideScreenshotWindowID010additionalmN3IDs18screenshotEncoding0R14ShouldBeOpaque0r8IncludesN6Shadow15enableAXDiffingAC2os12OSSignposterV_20AccessibilitySupport23FocusedUIElementContextV0aB4Core016UIElementContextG0OAQ17UIElementProtocol_pSgs6UInt32VSgSayAZG8SlimCore0mS0OS3btcfC",
+      "demangled": "ComputerUse.SkyshotOperation.init(signposter: os.OSSignposter, context: AccessibilitySupport.FocusedUIElementContext, contextType: ComputerUseCore.UIElementContextType, axTreeRootElement: AccessibilitySupport.UIElementProtocol?, overrideScreenshotWindowID: Swift.UInt32?, additionalScreenshotWindowIDs: [Swift.UInt32], screenshotEncoding: SlimCore.ScreenshotEncoding, screenshotShouldBeOpaque: Swift.Bool, screenshotIncludesWindowShadow: Swift.Bool, enableAXDiffing: Swift.Bool) -> ComputerUse.SkyshotOperation"
+    },
+    {
+      "address": "0x100235238",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV17captureScreenshot9imageSizeSo10CGImageRefaSo6CGSizeVSg_tYaKF",
+      "demangled": "ComputerUse.SkyshotOperation.captureScreenshot(imageSize: __C.CGSize?) async throws -> __C.CGImageRef"
+    },
+    {
+      "address": "0x100f4ada0",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV17captureScreenshot9imageSizeSo10CGImageRefaSo6CGSizeVSg_tYaKFTu",
+      "demangled": "async function pointer to ComputerUse.SkyshotOperation.captureScreenshot(imageSize: __C.CGSize?) async throws -> __C.CGImageRef"
+    },
+    {
+      "address": "0x1002357c8",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV7CaptureV14screenshotFile8SlimCore010ScreenshotG0VSgvg",
+      "demangled": "ComputerUse.SkyshotOperation.Capture.screenshotFile.getter : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x100f4adb8",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV7CaptureV14screenshotFile8SlimCore010ScreenshotG0VSgvpMV",
+      "demangled": "property descriptor for ComputerUse.SkyshotOperation.Capture.screenshotFile : SlimCore.ScreenshotFile?"
+    },
+    {
+      "address": "0x100232f34",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV7capture9treeCache9imageSize17includeScreenshot14continuingFrom30performAccessibilityEnablementAC7CaptureV0O7Support20TransformedUIElementV04TreeG0VSg_So6CGSizeVSgSb0aB4Core0tU8RevisionCyANGSgSbtYaKF",
+      "demangled": "ComputerUse.SkyshotOperation.capture(treeCache: AccessibilitySupport.TransformedUIElement.TreeCache?, imageSize: __C.CGSize?, includeScreenshot: Swift.Bool, continuingFrom: ComputerUseCore.UIElementTreeRevision<AccessibilitySupport.TransformedUIElement>?, performAccessibilityEnablement: Swift.Bool) async throws -> ComputerUse.SkyshotOperation.Capture"
+    },
+    {
+      "address": "0x100f4ad60",
+      "symbol": "_$s11ComputerUse16SkyshotOperationV7capture9treeCache9imageSize17includeScreenshot14continuingFrom30performAccessibilityEnablementAC7CaptureV0O7Support20TransformedUIElementV04TreeG0VSg_So6CGSizeVSgSb0aB4Core0tU8RevisionCyANGSgSbtYaKFTu",
+      "demangled": "async function pointer to ComputerUse.SkyshotOperation.capture(treeCache: AccessibilitySupport.TransformedUIElement.TreeCache?, imageSize: __C.CGSize?, includeScreenshot: Swift.Bool, continuingFrom: ComputerUseCore.UIElementTreeRevision<AccessibilitySupport.TransformedUIElement>?, performAccessibilityEnablement: Swift.Bool) async throws -> ComputerUse.SkyshotOperation.Capture"
+    },
+    {
+      "address": "0x1000e6d5c",
+      "symbol": "_$s11ComputerUse17EventStreamRecordV2id9timestamp4kind3app6window5mouse8keyboard9selection2ax10diagnosticACSi_10Foundation4DateVAA0cdC4KindOAA0cD3AppVSgAA0cD6WindowVSgAA0cD16MouseInteractionVSgAA0cd8KeyboardV0VSgAA0cD9SelectionVSgAA0cD6AXTreeVSgAA0cD10DiagnosticVSgtcfC",
+      "demangled": "ComputerUse.EventStreamRecord.init(id: Swift.Int, timestamp: Foundation.Date, kind: ComputerUse.EventStreamEventKind, app: ComputerUse.EventStreamApp?, window: ComputerUse.EventStreamWindow?, mouse: ComputerUse.EventStreamMouseInteraction?, keyboard: ComputerUse.EventStreamKeyboardInteraction?, selection: ComputerUse.EventStreamSelection?, ax: ComputerUse.EventStreamAXTree?, diagnostic: ComputerUse.EventStreamDiagnostic?) -> ComputerUse.EventStreamRecord"
+    },
+    {
+      "address": "0x1000e717c",
+      "symbol": "_$s11ComputerUse17EventStreamRecordV5mouseAA0cD16MouseInteractionVSgvg",
+      "demangled": "ComputerUse.EventStreamRecord.mouse.getter : ComputerUse.EventStreamMouseInteraction?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse17EventStreamRecordV5mouseAA0cD16MouseInteractionVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamRecord.mouse : ComputerUse.EventStreamMouseInteraction?"
+    },
+    {
+      "address": "0x1000e71c0",
+      "symbol": "_$s11ComputerUse17EventStreamRecordV8keyboardAA0cD19KeyboardInteractionVSgvg",
+      "demangled": "ComputerUse.EventStreamRecord.keyboard.getter : ComputerUse.EventStreamKeyboardInteraction?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse17EventStreamRecordV8keyboardAA0cD19KeyboardInteractionVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamRecord.keyboard : ComputerUse.EventStreamKeyboardInteraction?"
+    },
+    {
+      "address": "0x10104d9a0",
+      "symbol": "_$s11ComputerUse17LockScreenMonitorMp",
+      "demangled": "protocol descriptor for ComputerUse.LockScreenMonitor"
+    },
+    {
+      "address": "0x10104d9bc",
+      "symbol": "_$s11ComputerUse17LockScreenMonitorTL",
+      "demangled": "protocol requirements base descriptor for ComputerUse.LockScreenMonitor"
+    },
+    {
+      "address": "0x10104dac0",
+      "symbol": "_$s11ComputerUse18LockScreenGuardianMp",
+      "demangled": "protocol descriptor for ComputerUse.LockScreenGuardian"
+    },
+    {
+      "address": "0x10104dadc",
+      "symbol": "_$s11ComputerUse18LockScreenGuardianTL",
+      "demangled": "protocol requirements base descriptor for ComputerUse.LockScreenGuardian"
+    },
+    {
+      "address": "0x100047ac4",
+      "symbol": "_$s11ComputerUse19EventStreamRecorderC10_mouseDown33_78A9F7C151A9348EDDB5C9F74922A95DLLAA05MouseG4InfoAELLVSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.EventStreamRecorder.(_mouseDown in _78A9F7C151A9348EDDB5C9F74922A95D) : ComputerUse.(MouseDownInfo in _78A9F7C151A9348EDDB5C9F74922A95D)?"
+    },
+    {
+      "address": "0x10104d964",
+      "symbol": "_$s11ComputerUse20LockScreenControllerMp",
+      "demangled": "protocol descriptor for ComputerUse.LockScreenController"
+    },
+    {
+      "address": "0x10104d980",
+      "symbol": "_$s11ComputerUse20LockScreenControllerTL",
+      "demangled": "protocol requirements base descriptor for ComputerUse.LockScreenController"
+    },
+    {
+      "address": "0x100231d40",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC7elementACSo14AXUIElementRefa_tcfC",
+      "demangled": "ComputerUse.RefetchableUIElement.__allocating_init(element: __C.AXUIElementRef) -> ComputerUse.RefetchableUIElement"
+    },
+    {
+      "address": "0x10104ea64",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC7elementACSo14AXUIElementRefa_tcfCTq",
+      "demangled": "method descriptor for ComputerUse.RefetchableUIElement.__allocating_init(element: __C.AXUIElementRef) -> ComputerUse.RefetchableUIElement"
+    },
+    {
+      "address": "0x100231d40",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC7elementACSo14AXUIElementRefa_tcfc",
+      "demangled": "ComputerUse.RefetchableUIElement.init(element: __C.AXUIElementRef) -> ComputerUse.RefetchableUIElement"
+    },
+    {
+      "address": "0x100231a20",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC9axElementSo14AXUIElementRefavg",
+      "demangled": "ComputerUse.RefetchableUIElement.axElement.getter : __C.AXUIElementRef"
+    },
+    {
+      "address": "0x10104ea44",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC9axElementSo14AXUIElementRefavgTq",
+      "demangled": "method descriptor for ComputerUse.RefetchableUIElement.axElement.getter : __C.AXUIElementRef"
+    },
+    {
+      "address": "0x100f4ac6c",
+      "symbol": "_$s11ComputerUse20RefetchableUIElementC9axElementSo14AXUIElementRefavpMV",
+      "demangled": "property descriptor for ComputerUse.RefetchableUIElement.axElement : __C.AXUIElementRef"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC02onD12StateChanged33_90576DB4181ED9777FFF93EBE973C311LLySbYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(onLockStateChanged in _90576DB4181ED9777FFF93EBE973C311) : (@Swift.MainActor @Sendable (Swift.Bool) -> ())?"
+    },
+    {
+      "address": "0x1002287b4",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC07observedE7Settled02onH07Combine14AnyCancellableCyyScMYcc_tF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.observeLockScreenSettled(onSettled: @Swift.MainActor () -> ()) -> Combine.AnyCancellable"
+    },
+    {
+      "address": "0x100047d50",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC13previousState33_90576DB4181ED9777FFF93EBE973C311LLSbSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(previousState in _90576DB4181ED9777FFF93EBE973C311) : Swift.Bool?"
+    },
+    {
+      "address": "0x100228098",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC17lockUISettleDelay0g10UIFallbackI0ACs8DurationV_AGtcfC",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.__allocating_init(lockUISettleDelay: Swift.Duration, lockUIFallbackDelay: Swift.Duration) -> ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x10104e89c",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC17lockUISettleDelay0g10UIFallbackI0ACs8DurationV_AGtcfCTq",
+      "demangled": "method descriptor for ComputerUse.SystemLockScreenMonitor.__allocating_init(lockUISettleDelay: Swift.Duration, lockUIFallbackDelay: Swift.Duration) -> ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228260",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC17lockUISettleDelay0g10UIFallbackI0ACs8DurationV_AGtcfc",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.init(lockUISettleDelay: Swift.Duration, lockUIFallbackDelay: Swift.Duration) -> ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228660",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC4stopyyF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.stop() -> ()"
+    },
+    {
+      "address": "0x100228288",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC5start02onD12StateChangedyySbYbScMYcc_tF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.start(onLockStateChanged: @Swift.MainActor @Sendable (Swift.Bool) -> ()) -> ()"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC9observers33_90576DB4181ED9777FFF93EBE973C311LLSaySo8NSObject_pGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(observers in _90576DB4181ED9777FFF93EBE973C311) : [__C.NSObject]"
+    },
+    {
+      "address": "0x100f4a930",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCAA0deF0AAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.SystemLockScreenMonitor : ComputerUse.LockScreenMonitor in ComputerUse"
+    },
+    {
+      "address": "0x1011c9e78",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCAA0deF0AAWP",
+      "demangled": "protocol witness table for ComputerUse.SystemLockScreenMonitor : ComputerUse.LockScreenMonitor in ComputerUse"
+    },
+    {
+      "address": "0x100228df8",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCMa",
+      "demangled": "type metadata accessor for ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x1012799a8",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x10104e868",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCMn",
+      "demangled": "nominal type descriptor for ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x1012799e8",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCN",
+      "demangled": "type metadata for ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228dc0",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCfD",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.__deallocating_deinit"
+    },
+    {
+      "address": "0x100228d9c",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCfd",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.deinit"
+    },
+    {
+      "address": "0x1002386ac",
+      "symbol": "_$s11ComputerUse24SystemSelectionExtractorO7extract4from11contextType9treeCache14continuingFrom17axTreeRootElement30performAccessibilityEnablement23alwaysIncludeScreenshot15enableAXDiffingAA0cD0V0S7Support23FocusedUIElementContextV_0aB4Core016UIElementContextI0OAO20TransformedUIElementV0oK0VSgAR09UIElementO8RevisionCyAVGSgAO17UIElementProtocol_pSgS3btKFZ",
+      "demangled": "static ComputerUse.SystemSelectionExtractor.extract(from: AccessibilitySupport.FocusedUIElementContext, contextType: ComputerUseCore.UIElementContextType, treeCache: AccessibilitySupport.TransformedUIElement.TreeCache?, continuingFrom: ComputerUseCore.UIElementTreeRevision<AccessibilitySupport.TransformedUIElement>?, axTreeRootElement: AccessibilitySupport.UIElementProtocol?, performAccessibilityEnablement: Swift.Bool, alwaysIncludeScreenshot: Swift.Bool, enableAXDiffing: Swift.Bool) throws -> ComputerUse.SystemSelection"
+    },
+    {
+      "address": "0x10104d9dc",
+      "symbol": "_$s11ComputerUse26LockScreenOverlayPresenterMp",
+      "demangled": "protocol descriptor for ComputerUse.LockScreenOverlayPresenter"
+    },
+    {
+      "address": "0x10104d9f8",
+      "symbol": "_$s11ComputerUse26LockScreenOverlayPresenterTL",
+      "demangled": "protocol requirements base descriptor for ComputerUse.LockScreenOverlayPresenter"
+    },
+    {
+      "address": "0x100224370",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC02isE6LockedSbvg",
+      "demangled": "ComputerUse.SystemLockScreenController.isScreenLocked.getter : Swift.Bool"
+    },
+    {
+      "address": "0x100f4a8a0",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC02isE6LockedSbvpMV",
+      "demangled": "property descriptor for ComputerUse.SystemLockScreenController.isScreenLocked : Swift.Bool"
+    },
+    {
+      "address": "0x1002272f8",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC4lockyyF",
+      "demangled": "ComputerUse.SystemLockScreenController.lock() -> ()"
+    },
+    {
+      "address": "0x1002243b0",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC6unlockSbyYaKF",
+      "demangled": "ComputerUse.SystemLockScreenController.unlock() async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x100f4a860",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC6unlockSbyYaKFTu",
+      "demangled": "async function pointer to ComputerUse.SystemLockScreenController.unlock() async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x100224280",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC7timeout12pollInterval11submitDelay012verificationK031loginAuthorizationBrokerFactoryACs8DurationV_A3jA0de5LoginN8Approver_pyScMYcctcfC",
+      "demangled": "ComputerUse.SystemLockScreenController.__allocating_init(timeout: Swift.Duration, pollInterval: Swift.Duration, submitDelay: Swift.Duration, verificationDelay: Swift.Duration, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x10104e860",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC7timeout12pollInterval11submitDelay012verificationK031loginAuthorizationBrokerFactoryACs8DurationV_A3jA0de5LoginN8Approver_pyScMYcctcfCTq",
+      "demangled": "method descriptor for ComputerUse.SystemLockScreenController.__allocating_init(timeout: Swift.Duration, pollInterval: Swift.Duration, submitDelay: Swift.Duration, verificationDelay: Swift.Duration, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x10022432c",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC7timeout12pollInterval11submitDelay012verificationK031loginAuthorizationBrokerFactoryACs8DurationV_A3jA0de5LoginN8Approver_pyScMYcctcfc",
+      "demangled": "ComputerUse.SystemLockScreenController.init(timeout: Swift.Duration, pollInterval: Swift.Duration, submitDelay: Swift.Duration, verificationDelay: Swift.Duration, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x100f4a888",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCAA0deF0AAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.SystemLockScreenController : ComputerUse.LockScreenController in ComputerUse"
+    },
+    {
+      "address": "0x1011c9dd8",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCAA0deF0AAWP",
+      "demangled": "protocol witness table for ComputerUse.SystemLockScreenController : ComputerUse.LockScreenController in ComputerUse"
+    },
+    {
+      "address": "0x10022752c",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCMa",
+      "demangled": "type metadata accessor for ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x1012798d8",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x10104e82c",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCMn",
+      "demangled": "nominal type descriptor for ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x101279918",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCN",
+      "demangled": "type metadata for ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x100227320",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCfD",
+      "demangled": "ComputerUse.SystemLockScreenController.__deallocating_deinit"
+    },
+    {
+      "address": "0x1002272fc",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCfd",
+      "demangled": "ComputerUse.SystemLockScreenController.deinit"
+    },
+    {
+      "address": "0x1000e96cc",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV10clickCountSiSgvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.clickCount.getter : Swift.Int?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV10clickCountSiSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.clickCount : Swift.Int?"
+    },
+    {
+      "address": "0x1000e9730",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV11destinationAA0cdeF12DragEndpointVSgvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.destination.getter : ComputerUse.EventStreamMouseInteractionDragEndpoint?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV11destinationAA0cdeF12DragEndpointVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.destination : ComputerUse.EventStreamMouseInteractionDragEndpoint?"
+    },
+    {
+      "address": "0x1000e9a94",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV4fromACs7Decoder_p_tKcfC",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.init(from: Swift.Decoder) throws -> ComputerUse.EventStreamMouseInteraction"
+    },
+    {
+      "address": "0x1000e6f00",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6button10clickCount9modifiers6target6origin11destinationACSSSg_SiSgSaySSGAA0cD9AXElementVSgAA0cdeF12DragEndpointVSgARtcfC",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.init(button: Swift.String?, clickCount: Swift.Int?, modifiers: [Swift.String], target: ComputerUse.EventStreamAXElement?, origin: ComputerUse.EventStreamMouseInteractionDragEndpoint?, destination: ComputerUse.EventStreamMouseInteractionDragEndpoint?) -> ComputerUse.EventStreamMouseInteraction"
+    },
+    {
+      "address": "0x10000add8",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6buttonSSSgvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.button.getter : Swift.String?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6buttonSSSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.button : Swift.String?"
+    },
+    {
+      "address": "0x1000e9adc",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6encode2toys7Encoder_p_tKF",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.encode(to: Swift.Encoder) throws -> ()"
+    },
+    {
+      "address": "0x1000e9704",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6originAA0cdeF12DragEndpointVSgvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.origin.getter : ComputerUse.EventStreamMouseInteractionDragEndpoint?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6originAA0cdeF12DragEndpointVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.origin : ComputerUse.EventStreamMouseInteractionDragEndpoint?"
+    },
+    {
+      "address": "0x1000e96d8",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6targetAA0cD9AXElementVSgvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.target.getter : ComputerUse.EventStreamAXElement?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV6targetAA0cD9AXElementVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.target : ComputerUse.EventStreamAXElement?"
+    },
+    {
+      "address": "0x1000639ec",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV9modifiersSaySSGvg",
+      "demangled": "ComputerUse.EventStreamMouseInteraction.modifiers.getter : [Swift.String]"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionV9modifiersSaySSGvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamMouseInteraction.modifiers : [Swift.String]"
+    },
+    {
+      "address": "0x1000f7fe4",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionVMa",
+      "demangled": "type metadata accessor for ComputerUse.EventStreamMouseInteraction"
+    },
+    {
+      "address": "0x10104c058",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionVMn",
+      "demangled": "nominal type descriptor for ComputerUse.EventStreamMouseInteraction"
+    },
+    {
+      "address": "0x1011c1298",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionVN",
+      "demangled": "type metadata for ComputerUse.EventStreamMouseInteraction"
+    },
+    {
+      "address": "0x100f418c8",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionVSEAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.EventStreamMouseInteraction : Swift.Encodable in ComputerUse"
+    },
+    {
+      "address": "0x100f418a0",
+      "symbol": "_$s11ComputerUse27EventStreamMouseInteractionVSeAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.EventStreamMouseInteraction : Swift.Decodable in ComputerUse"
+    },
+    {
+      "address": "0x1001b14b4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC04lockD10Controller0gD7Monitor16overlayPresenter013physicalInputI0AcA0cdH0_p_AA0cdI0_pAA0cd7OverlayK0_pAA0cd8PhysicalmI0_ptcfC",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.__allocating_init(lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor) -> ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x10104db40",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC04lockD10Controller0gD7Monitor16overlayPresenter013physicalInputI0AcA0cdH0_p_AA0cdI0_pAA0cd7OverlayK0_pAA0cd8PhysicalmI0_ptcfCTq",
+      "demangled": "method descriptor for ComputerUse.LockScreenGuardianCoordinator.__allocating_init(lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor) -> ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b15d0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC04lockD10Controller0gD7Monitor16overlayPresenter013physicalInputI0AcA0cdH0_p_AA0cdI0_pAA0cd7OverlayK0_pAA0cd8PhysicalmI0_ptcfc",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.init(lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor) -> ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b1820",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC15withUnlockGuard8threadID7performSbSS_SbyYaYbKScMYcctYaKF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.withUnlockGuard(threadID: Swift.String, perform: @Swift.MainActor @Sendable () async throws -> Swift.Bool) async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x100f47c20",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC15withUnlockGuard8threadID7performSbSS_SbyYaYbKScMYcctYaKFTu",
+      "demangled": "async function pointer to ComputerUse.LockScreenGuardianCoordinator.withUnlockGuard(threadID: Swift.String, perform: @Swift.MainActor @Sendable () async throws -> Swift.Bool) async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x1001b1b14",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC16beginUnlockGuard8threadIDySS_tYaKF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.beginUnlockGuard(threadID: Swift.String) async throws -> ()"
+    },
+    {
+      "address": "0x100f47c28",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC16beginUnlockGuard8threadIDySS_tYaKFTu",
+      "demangled": "async function pointer to ComputerUse.LockScreenGuardianCoordinator.beginUnlockGuard(threadID: Swift.String) async throws -> ()"
+    },
+    {
+      "address": "0x1001b1de4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC19completeUnlockGuard8threadID03didH0ySS_SbtF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.completeUnlockGuard(threadID: Swift.String, didUnlock: Swift.Bool) -> ()"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC20physicalInputHandler33_84CB56736917A0E476E98A7BCD7155FCLLyyYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(physicalInputHandler in _84CB56736917A0E476E98A7BCD7155FC) : (@Swift.MainActor @Sendable () -> ())?"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC21autoUnlockedThreadIDs33_84CB56736917A0E476E98A7BCD7155FCLLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(autoUnlockedThreadIDs in _84CB56736917A0E476E98A7BCD7155FC) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC22pendingUnlockThreadIDs33_84CB56736917A0E476E98A7BCD7155FCLLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(pendingUnlockThreadIDs in _84CB56736917A0E476E98A7BCD7155FC) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x1001b22fc",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC23retainAutoUnlockedLease8threadIDySS_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.retainAutoUnlockedLease(threadID: Swift.String) -> ()"
+    },
+    {
+      "address": "0x1001b17c0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC23setPhysicalInputHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setPhysicalInputHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x1001b2484",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC24releaseAutoUnlockedLease8threadIDySS_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.releaseAutoUnlockedLease(threadID: Swift.String) -> ()"
+    },
+    {
+      "address": "0x100009888",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC24setConnectionLossHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setConnectionLossHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x1001b2898",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC28serviceConnectionInvalidated18onCleanupCompletedyyyScMYccSg_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.serviceConnectionInvalidated(onCleanupCompleted: (@Swift.MainActor () -> ())?) -> ()"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC30relockOverlaySettleObservation33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettleObservation in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC30relockOverlaySettlingAssertion33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettlingAssertion in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC32activeAutoUnlockOverlayAssertion33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(activeAutoUnlockOverlayAssertion in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC32relockOverlaySettlingCompletions33_84CB56736917A0E476E98A7BCD7155FCLLSayyyScMYccGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettlingCompletions in _84CB56736917A0E476E98A7BCD7155FC) : [@Swift.MainActor () -> ()]"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC33pendingUnlockPhysicalInputHandler33_84CB56736917A0E476E98A7BCD7155FCLLyyYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(pendingUnlockPhysicalInputHandler in _84CB56736917A0E476E98A7BCD7155FC) : (@Swift.MainActor @Sendable () -> ())?"
+    },
+    {
+      "address": "0x1001b17f0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC36setPendingUnlockPhysicalInputHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setPendingUnlockPhysicalInputHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x100f47c30",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCAA0cdE0AAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.LockScreenGuardianCoordinator : ComputerUse.LockScreenGuardian in ComputerUse"
+    },
+    {
+      "address": "0x1011c6308",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCAA0cdE0AAWP",
+      "demangled": "protocol witness table for ComputerUse.LockScreenGuardianCoordinator : ComputerUse.LockScreenGuardian in ComputerUse"
+    },
+    {
+      "address": "0x1001b32f8",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCMa",
+      "demangled": "type metadata accessor for ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x101277c88",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x10104db0c",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCMn",
+      "demangled": "nominal type descriptor for ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x101277cc8",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCN",
+      "demangled": "type metadata for ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b2f9c",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCfD",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b2f28",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCfd",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.deinit"
+    },
+    {
+      "address": "0x100049dc0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV13keyEquivalentSSSgvg",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.keyEquivalent.getter : Swift.String?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV13keyEquivalentSSSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamKeyboardInteraction.keyEquivalent : Swift.String?"
+    },
+    {
+      "address": "0x1000eaa10",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV4fromACs7Decoder_p_tKcfC",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.init(from: Swift.Decoder) throws -> ComputerUse.EventStreamKeyboardInteraction"
+    },
+    {
+      "address": "0x1000e6ae0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV4text13keyEquivalent9modifiers6targetACSSSg_AHSaySSGAA0cD9AXElementVSgtcfC",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.init(text: Swift.String?, keyEquivalent: Swift.String?, modifiers: [Swift.String], target: ComputerUse.EventStreamAXElement?) -> ComputerUse.EventStreamKeyboardInteraction"
+    },
+    {
+      "address": "0x10000add8",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV4textSSSgvg",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.text.getter : Swift.String?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV4textSSSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamKeyboardInteraction.text : Swift.String?"
+    },
+    {
+      "address": "0x1000eaa80",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV6encode2toys7Encoder_p_tKF",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.encode(to: Swift.Encoder) throws -> ()"
+    },
+    {
+      "address": "0x1000e96d8",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV6targetAA0cD9AXElementVSgvg",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.target.getter : ComputerUse.EventStreamAXElement?"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV6targetAA0cD9AXElementVSgvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamKeyboardInteraction.target : ComputerUse.EventStreamAXElement?"
+    },
+    {
+      "address": "0x1000639ec",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV9modifiersSaySSGvg",
+      "demangled": "ComputerUse.EventStreamKeyboardInteraction.modifiers.getter : [Swift.String]"
+    },
+    {
+      "address": "0x100f41dd0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionV9modifiersSaySSGvpMV",
+      "demangled": "property descriptor for ComputerUse.EventStreamKeyboardInteraction.modifiers : [Swift.String]"
+    },
+    {
+      "address": "0x1000f8f4c",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionVMa",
+      "demangled": "type metadata accessor for ComputerUse.EventStreamKeyboardInteraction"
+    },
+    {
+      "address": "0x10104c090",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionVMn",
+      "demangled": "nominal type descriptor for ComputerUse.EventStreamKeyboardInteraction"
+    },
+    {
+      "address": "0x1011c13b0",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionVN",
+      "demangled": "type metadata for ComputerUse.EventStreamKeyboardInteraction"
+    },
+    {
+      "address": "0x100f41990",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionVSEAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.EventStreamKeyboardInteraction : Swift.Encodable in ComputerUse"
+    },
+    {
+      "address": "0x100f41968",
+      "symbol": "_$s11ComputerUse30EventStreamKeyboardInteractionVSeAAMc",
+      "demangled": "protocol conformance descriptor for ComputerUse.EventStreamKeyboardInteraction : Swift.Decodable in ComputerUse"
+    },
+    {
+      "address": "0x10104da10",
+      "symbol": "_$s11ComputerUse30LockScreenPhysicalInputMonitorMp",
+      "demangled": "protocol descriptor for ComputerUse.LockScreenPhysicalInputMonitor"
+    },
+    {
+      "address": "0x10104da2c",
+      "symbol": "_$s11ComputerUse30LockScreenPhysicalInputMonitorTL",
+      "demangled": "protocol requirements base descriptor for ComputerUse.LockScreenPhysicalInputMonitor"
+    },
+    {
+      "address": "0x1001ad428",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC02iseF7Enabled04lockD10Controller0jD7Monitor16overlayPresenter013physicalInputL00jD8Guardian27maxAttemptsPerLockedEpisodeACSbyc_AA0cdK0_pAA0cdL0_pAA0cd7OverlayN0_pAA0cd8PhysicalpL0_pAA0cdQ0_pSgSitcfC",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.__allocating_init(isAutoUnlockEnabled: () -> Swift.Bool, lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor, lockScreenGuardian: ComputerUse.LockScreenGuardian?, maxAttemptsPerLockedEpisode: Swift.Int) -> ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x10104da78",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC02iseF7Enabled04lockD10Controller0jD7Monitor16overlayPresenter013physicalInputL00jD8Guardian27maxAttemptsPerLockedEpisodeACSbyc_AA0cdK0_pAA0cdL0_pAA0cd7OverlayN0_pAA0cd8PhysicalpL0_pAA0cdQ0_pSgSitcfCTq",
+      "demangled": "method descriptor for ComputerUse.LockScreenAutoUnlockCoordinator.__allocating_init(isAutoUnlockEnabled: () -> Swift.Bool, lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor, lockScreenGuardian: ComputerUse.LockScreenGuardian?, maxAttemptsPerLockedEpisode: Swift.Int) -> ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x1001ad730",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC02iseF7Enabled04lockD10Controller0jD7Monitor16overlayPresenter013physicalInputL00jD8Guardian27maxAttemptsPerLockedEpisodeACSbyc_AA0cdK0_pAA0cdL0_pAA0cd7OverlayN0_pAA0cd8PhysicalpL0_pAA0cdQ0_pSgSitcfc",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.init(isAutoUnlockEnabled: () -> Swift.Bool, lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor, lockScreenGuardian: ComputerUse.LockScreenGuardian?, maxAttemptsPerLockedEpisode: Swift.Int) -> ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x1001adec4",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC09hasActiveeF0Sbvg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.hasActiveAutoUnlock.getter : Swift.Bool"
+    },
+    {
+      "address": "0x100f47a40",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC09hasActiveeF0SbvpMV",
+      "demangled": "property descriptor for ComputerUse.LockScreenAutoUnlockCoordinator.hasActiveAutoUnlock : Swift.Bool"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC09proactiveF4Task33_40E26854AEC31D7E42E5CF920A9CCEC9LLScTyyts5NeverOGSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(proactiveUnlockTask in _40E26854AEC31D7E42E5CF920A9CCEC9) : Swift.Task<(), Swift.Never>?"
+    },
+    {
+      "address": "0x1001ad3b8",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO11descriptionSSvg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.description.getter : Swift.String"
+    },
+    {
+      "address": "0x100f47a40",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO11descriptionSSvpMV",
+      "demangled": "property descriptor for ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.description : Swift.String"
+    },
+    {
+      "address": "0x10009031c",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO21__derived_enum_equalsySbAE_AEtFZ",
+      "demangled": "static ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.__derived_enum_equals(ComputerUse.LockScreenAutoUnlockCoordinator.AccessError, ComputerUse.LockScreenAutoUnlockCoordinator.AccessError) -> Swift.Bool"
+    },
+    {
+      "address": "0x10009032c",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO4hash4intoys6HasherVz_tF",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.hash(into: inout Swift.Hasher) -> ()"
+    },
+    {
+      "address": "0x100090350",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO9hashValueSivg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.hashValue.getter : Swift.Int"
+    },
+    {
+      "address": "0x100f47a40",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO9hashValueSivpMV",
+      "demangled": "property descriptor for ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.hashValue : Swift.Int"
+    }
+  ],
+  "inputAndLockSymbols": [
+    {
+      "address": "0x10018166c",
+      "symbol": "_$s11ComputerUse0aB16IPCSenderContextV26allowsLockScreenAutoUnlockSbvg",
+      "demangled": "ComputerUse.ComputerUseIPCSenderContext.allowsLockScreenAutoUnlock.getter : Swift.Bool"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC02onD12StateChanged33_90576DB4181ED9777FFF93EBE973C311LLySbYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(onLockStateChanged in _90576DB4181ED9777FFF93EBE973C311) : (@Swift.MainActor @Sendable (Swift.Bool) -> ())?"
+    },
+    {
+      "address": "0x1002287b4",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC07observedE7Settled02onH07Combine14AnyCancellableCyyScMYcc_tF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.observeLockScreenSettled(onSettled: @Swift.MainActor () -> ()) -> Combine.AnyCancellable"
+    },
+    {
+      "address": "0x100047d50",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC13previousState33_90576DB4181ED9777FFF93EBE973C311LLSbSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(previousState in _90576DB4181ED9777FFF93EBE973C311) : Swift.Bool?"
+    },
+    {
+      "address": "0x100228098",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC17lockUISettleDelay0g10UIFallbackI0ACs8DurationV_AGtcfC",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.__allocating_init(lockUISettleDelay: Swift.Duration, lockUIFallbackDelay: Swift.Duration) -> ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228260",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC17lockUISettleDelay0g10UIFallbackI0ACs8DurationV_AGtcfc",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.init(lockUISettleDelay: Swift.Duration, lockUIFallbackDelay: Swift.Duration) -> ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228660",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC4stopyyF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.stop() -> ()"
+    },
+    {
+      "address": "0x100228288",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC5start02onD12StateChangedyySbYbScMYcc_tF",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.start(onLockStateChanged: @Swift.MainActor @Sendable (Swift.Bool) -> ()) -> ()"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorC9observers33_90576DB4181ED9777FFF93EBE973C311LLSaySo8NSObject_pGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenMonitor.(observers in _90576DB4181ED9777FFF93EBE973C311) : [__C.NSObject]"
+    },
+    {
+      "address": "0x1012799a8",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenMonitor"
+    },
+    {
+      "address": "0x100228dc0",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCfD",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.__deallocating_deinit"
+    },
+    {
+      "address": "0x100228d9c",
+      "symbol": "_$s11ComputerUse23SystemLockScreenMonitorCfd",
+      "demangled": "ComputerUse.SystemLockScreenMonitor.deinit"
+    },
+    {
+      "address": "0x100224370",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC02isE6LockedSbvg",
+      "demangled": "ComputerUse.SystemLockScreenController.isScreenLocked.getter : Swift.Bool"
+    },
+    {
+      "address": "0x1002272f8",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC4lockyyF",
+      "demangled": "ComputerUse.SystemLockScreenController.lock() -> ()"
+    },
+    {
+      "address": "0x1002243b0",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC6unlockSbyYaKF",
+      "demangled": "ComputerUse.SystemLockScreenController.unlock() async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x100224280",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC7timeout12pollInterval11submitDelay012verificationK031loginAuthorizationBrokerFactoryACs8DurationV_A3jA0de5LoginN8Approver_pyScMYcctcfC",
+      "demangled": "ComputerUse.SystemLockScreenController.__allocating_init(timeout: Swift.Duration, pollInterval: Swift.Duration, submitDelay: Swift.Duration, verificationDelay: Swift.Duration, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x10022432c",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerC7timeout12pollInterval11submitDelay012verificationK031loginAuthorizationBrokerFactoryACs8DurationV_A3jA0de5LoginN8Approver_pyScMYcctcfc",
+      "demangled": "ComputerUse.SystemLockScreenController.init(timeout: Swift.Duration, pollInterval: Swift.Duration, submitDelay: Swift.Duration, verificationDelay: Swift.Duration, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x1012798d8",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenController"
+    },
+    {
+      "address": "0x100227320",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCfD",
+      "demangled": "ComputerUse.SystemLockScreenController.__deallocating_deinit"
+    },
+    {
+      "address": "0x1002272fc",
+      "symbol": "_$s11ComputerUse26SystemLockScreenControllerCfd",
+      "demangled": "ComputerUse.SystemLockScreenController.deinit"
+    },
+    {
+      "address": "0x1001b14b4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC04lockD10Controller0gD7Monitor16overlayPresenter013physicalInputI0AcA0cdH0_p_AA0cdI0_pAA0cd7OverlayK0_pAA0cd8PhysicalmI0_ptcfC",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.__allocating_init(lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor) -> ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b15d0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC04lockD10Controller0gD7Monitor16overlayPresenter013physicalInputI0AcA0cdH0_p_AA0cdI0_pAA0cd7OverlayK0_pAA0cd8PhysicalmI0_ptcfc",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.init(lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor) -> ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b1820",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC15withUnlockGuard8threadID7performSbSS_SbyYaYbKScMYcctYaKF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.withUnlockGuard(threadID: Swift.String, perform: @Swift.MainActor @Sendable () async throws -> Swift.Bool) async throws -> Swift.Bool"
+    },
+    {
+      "address": "0x1001b1b14",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC16beginUnlockGuard8threadIDySS_tYaKF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.beginUnlockGuard(threadID: Swift.String) async throws -> ()"
+    },
+    {
+      "address": "0x1001b1de4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC19completeUnlockGuard8threadID03didH0ySS_SbtF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.completeUnlockGuard(threadID: Swift.String, didUnlock: Swift.Bool) -> ()"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC20physicalInputHandler33_84CB56736917A0E476E98A7BCD7155FCLLyyYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(physicalInputHandler in _84CB56736917A0E476E98A7BCD7155FC) : (@Swift.MainActor @Sendable () -> ())?"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC21autoUnlockedThreadIDs33_84CB56736917A0E476E98A7BCD7155FCLLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(autoUnlockedThreadIDs in _84CB56736917A0E476E98A7BCD7155FC) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC22pendingUnlockThreadIDs33_84CB56736917A0E476E98A7BCD7155FCLLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(pendingUnlockThreadIDs in _84CB56736917A0E476E98A7BCD7155FC) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x1001b22fc",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC23retainAutoUnlockedLease8threadIDySS_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.retainAutoUnlockedLease(threadID: Swift.String) -> ()"
+    },
+    {
+      "address": "0x1001b17c0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC23setPhysicalInputHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setPhysicalInputHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x1001b2484",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC24releaseAutoUnlockedLease8threadIDySS_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.releaseAutoUnlockedLease(threadID: Swift.String) -> ()"
+    },
+    {
+      "address": "0x100009888",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC24setConnectionLossHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setConnectionLossHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x1001b2898",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC28serviceConnectionInvalidated18onCleanupCompletedyyyScMYccSg_tF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.serviceConnectionInvalidated(onCleanupCompleted: (@Swift.MainActor () -> ())?) -> ()"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC30relockOverlaySettleObservation33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettleObservation in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC30relockOverlaySettlingAssertion33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettlingAssertion in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC32activeAutoUnlockOverlayAssertion33_84CB56736917A0E476E98A7BCD7155FCLL7Combine14AnyCancellableCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(activeAutoUnlockOverlayAssertion in _84CB56736917A0E476E98A7BCD7155FC) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC32relockOverlaySettlingCompletions33_84CB56736917A0E476E98A7BCD7155FCLLSayyyScMYccGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(relockOverlaySettlingCompletions in _84CB56736917A0E476E98A7BCD7155FC) : [@Swift.MainActor () -> ()]"
+    },
+    {
+      "address": "0x10002dc54",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC33pendingUnlockPhysicalInputHandler33_84CB56736917A0E476E98A7BCD7155FCLLyyYbScMYccSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenGuardianCoordinator.(pendingUnlockPhysicalInputHandler in _84CB56736917A0E476E98A7BCD7155FC) : (@Swift.MainActor @Sendable () -> ())?"
+    },
+    {
+      "address": "0x1001b17f0",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorC36setPendingUnlockPhysicalInputHandleryyyyYbScMYccF",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.setPendingUnlockPhysicalInputHandler(@Swift.MainActor @Sendable () -> ()) -> ()"
+    },
+    {
+      "address": "0x101277c88",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenGuardianCoordinator"
+    },
+    {
+      "address": "0x1001b2f9c",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCfD",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b2f28",
+      "symbol": "_$s11ComputerUse29LockScreenGuardianCoordinatorCfd",
+      "demangled": "ComputerUse.LockScreenGuardianCoordinator.deinit"
+    },
+    {
+      "address": "0x1001ad428",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC02iseF7Enabled04lockD10Controller0jD7Monitor16overlayPresenter013physicalInputL00jD8Guardian27maxAttemptsPerLockedEpisodeACSbyc_AA0cdK0_pAA0cdL0_pAA0cd7OverlayN0_pAA0cd8PhysicalpL0_pAA0cdQ0_pSgSitcfC",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.__allocating_init(isAutoUnlockEnabled: () -> Swift.Bool, lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor, lockScreenGuardian: ComputerUse.LockScreenGuardian?, maxAttemptsPerLockedEpisode: Swift.Int) -> ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x1001ad730",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC02iseF7Enabled04lockD10Controller0jD7Monitor16overlayPresenter013physicalInputL00jD8Guardian27maxAttemptsPerLockedEpisodeACSbyc_AA0cdK0_pAA0cdL0_pAA0cd7OverlayN0_pAA0cd8PhysicalpL0_pAA0cdQ0_pSgSitcfc",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.init(isAutoUnlockEnabled: () -> Swift.Bool, lockScreenController: ComputerUse.LockScreenController, lockScreenMonitor: ComputerUse.LockScreenMonitor, overlayPresenter: ComputerUse.LockScreenOverlayPresenter, physicalInputMonitor: ComputerUse.LockScreenPhysicalInputMonitor, lockScreenGuardian: ComputerUse.LockScreenGuardian?, maxAttemptsPerLockedEpisode: Swift.Int) -> ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x1001adec4",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC09hasActiveeF0Sbvg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.hasActiveAutoUnlock.getter : Swift.Bool"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC09proactiveF4Task33_40E26854AEC31D7E42E5CF920A9CCEC9LLScTyyts5NeverOGSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(proactiveUnlockTask in _40E26854AEC31D7E42E5CF920A9CCEC9) : Swift.Task<(), Swift.Never>?"
+    },
+    {
+      "address": "0x1001ad3b8",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO11descriptionSSvg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.description.getter : Swift.String"
+    },
+    {
+      "address": "0x10009031c",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO21__derived_enum_equalsySbAE_AEtFZ",
+      "demangled": "static ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.__derived_enum_equals(ComputerUse.LockScreenAutoUnlockCoordinator.AccessError, ComputerUse.LockScreenAutoUnlockCoordinator.AccessError) -> Swift.Bool"
+    },
+    {
+      "address": "0x10009032c",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO4hash4intoys6HasherVz_tF",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.hash(into: inout Swift.Hasher) -> ()"
+    },
+    {
+      "address": "0x100090350",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC11AccessErrorO9hashValueSivg",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.AccessError.hashValue.getter : Swift.Int"
+    },
+    {
+      "address": "0x1001af418",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC14codexTurnEnded8threadIDySS_tF",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.codexTurnEnded(threadID: Swift.String) -> ()"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC15activeThreadIDs33_40E26854AEC31D7E42E5CF920A9CCEC9LLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(activeThreadIDs in _40E26854AEC31D7E42E5CF920A9CCEC9) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x100018398",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC16suppressionState33_40E26854AEC31D7E42E5CF920A9CCEC9LLAC011SuppressionI0AELLOvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(suppressionState in _40E26854AEC31D7E42E5CF920A9CCEC9) : ComputerUse.LockScreenAutoUnlockCoordinator.(SuppressionState in _40E26854AEC31D7E42E5CF920A9CCEC9)"
+    },
+    {
+      "address": "0x1001adf00",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC17prepareForRequest8threadIDySSSg_tYaKF",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.prepareForRequest(threadID: Swift.String?) async throws -> ()"
+    },
+    {
+      "address": "0x100047754",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC21autoUnlockedThreadIDs33_40E26854AEC31D7E42E5CF920A9CCEC9LLShySSGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(autoUnlockedThreadIDs in _40E26854AEC31D7E42E5CF920A9CCEC9) : Swift.Set<Swift.String>"
+    },
+    {
+      "address": "0x1001ada6c",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC29handlePhysicalUserInteractionyyF",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.handlePhysicalUserInteraction() -> ()"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorC30attemptsInCurrentLockedEpisode33_40E26854AEC31D7E42E5CF920A9CCEC9LLSivpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenAutoUnlockCoordinator.(attemptsInCurrentLockedEpisode in _40E26854AEC31D7E42E5CF920A9CCEC9) : Swift.Int"
+    },
+    {
+      "address": "0x101277b98",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenAutoUnlockCoordinator"
+    },
+    {
+      "address": "0x1001b05ac",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorCfD",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b0560",
+      "symbol": "_$s11ComputerUse31LockScreenAutoUnlockCoordinatorCfd",
+      "demangled": "ComputerUse.LockScreenAutoUnlockCoordinator.deinit"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC14screenObserver33_34F04F78AD6622AA78D08BDF92348FAALLSo8NSObject_pSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenOverlayPresenter.(screenObserver in _34F04F78AD6622AA78D08BDF92348FAA) : __C.NSObject?"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC18cachedProfileImage33_34F04F78AD6622AA78D08BDF92348FAALLSo7NSImageCSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenOverlayPresenter.(cachedProfileImage in _34F04F78AD6622AA78D08BDF92348FAA) : __C.NSImage?"
+    },
+    {
+      "address": "0x100018398",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC21hasLoadedProfileImage33_34F04F78AD6622AA78D08BDF92348FAALLSbvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenOverlayPresenter.(hasLoadedProfileImage in _34F04F78AD6622AA78D08BDF92348FAA) : Swift.Bool"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC31wallpaperMonitoringCancellables33_34F04F78AD6622AA78D08BDF92348FAALLSay7Combine14AnyCancellableCGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenOverlayPresenter.(wallpaperMonitoringCancellables in _34F04F78AD6622AA78D08BDF92348FAA) : [Combine.AnyCancellable]"
+    },
+    {
+      "address": "0x100229f90",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC4hideyyF",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.hide() -> ()"
+    },
+    {
+      "address": "0x1002299cc",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC4showyyF",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.show() -> ()"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterC7windows33_34F04F78AD6622AA78D08BDF92348FAALLSaySo8NSWindowCGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenOverlayPresenter.(windows in _34F04F78AD6622AA78D08BDF92348FAA) : [__C.NSWindow]"
+    },
+    {
+      "address": "0x100229938",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterCACycfC",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.__allocating_init() -> ComputerUse.SystemLockScreenOverlayPresenter"
+    },
+    {
+      "address": "0x1002299b0",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterCACycfc",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.init() -> ComputerUse.SystemLockScreenOverlayPresenter"
+    },
+    {
+      "address": "0x101279b58",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenOverlayPresenter"
+    },
+    {
+      "address": "0x10022c8e0",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterCfD",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.__deallocating_deinit"
+    },
+    {
+      "address": "0x10022c8ac",
+      "symbol": "_$s11ComputerUse32SystemLockScreenOverlayPresenterCfd",
+      "demangled": "ComputerUse.SystemLockScreenOverlayPresenter.deinit"
+    },
+    {
+      "address": "0x1001b43b8",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC014consumePendingeF7AttemptSbyF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.consumePendingLoginAuthorizationAttempt() -> Swift.Bool"
+    },
+    {
+      "address": "0x1001b4214",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC05begineF7AttemptAA0cdefI0CyF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.beginLoginAuthorizationAttempt() -> ComputerUse.LockScreenLoginAuthorizationAttempt"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC13activeAttempt022_AB0ECDBAC62ED897F9DE0M9BB8D0356CLLAA0cdefI0CSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenLoginAuthorizationBroker.(activeAttempt in _AB0ECDBAC62ED897F9DE0F9BB8D0356C) : ComputerUse.LockScreenLoginAuthorizationAttempt?"
+    },
+    {
+      "address": "0x1001b41b8",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC6sharedACvau",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.shared.unsafeMutableAddressor : ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x1001b41f8",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC6sharedACvgZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationBroker.shared.getter : ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x1012d0bc8",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerC6sharedACvpZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationBroker.shared : ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x1001b4194",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerCACycfC",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.__allocating_init() -> ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x1001b4208",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerCACycfc",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.init() -> ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x101277e38",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenLoginAuthorizationBroker"
+    },
+    {
+      "address": "0x1001b4424",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerCfD",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b4408",
+      "symbol": "_$s11ComputerUse34LockScreenLoginAuthorizationBrokerCfd",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationBroker.deinit"
+    },
+    {
+      "address": "0x10009031c",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC10ResolutionO21__derived_enum_equalsySbAE_AEtFZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution.__derived_enum_equals(ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution, ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution) -> Swift.Bool"
+    },
+    {
+      "address": "0x10009032c",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC10ResolutionO4hash4intoys6HasherVz_tF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution.hash(into: inout Swift.Hasher) -> ()"
+    },
+    {
+      "address": "0x100090350",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC10ResolutionO9hashValueSivg",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution.hashValue.getter : Swift.Int"
+    },
+    {
+      "address": "0x100047eec",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC10resolution022_AB0ECDBAC62ED897F9DE0L9BB8D0356CLLAC10ResolutionOSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenLoginAuthorizationAttempt.(resolution in _AB0ECDBAC62ED897F9DE0F9BB8D0356C) : ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution?"
+    },
+    {
+      "address": "0x1001b36e4",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC17waitForResolution7timeoutAC0J0Os8DurationV_tYaF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.waitForResolution(timeout: Swift.Duration) async -> ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution"
+    },
+    {
+      "address": "0x1001b345c",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC6revokeyyF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.revoke() -> ()"
+    },
+    {
+      "address": "0x100047cc4",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptC7waiters022_AB0ECDBAC62ED897F9DE0L9BB8D0356CLLSayScCyAC10ResolutionOs5NeverOGGvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenLoginAuthorizationAttempt.(waiters in _AB0ECDBAC62ED897F9DE0F9BB8D0356C) : [Swift.CheckedContinuation<ComputerUse.LockScreenLoginAuthorizationAttempt.Resolution, Swift.Never>]"
+    },
+    {
+      "address": "0x101277d88",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenLoginAuthorizationAttempt"
+    },
+    {
+      "address": "0x1001b4140",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptCfD",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b411c",
+      "symbol": "_$s11ComputerUse35LockScreenLoginAuthorizationAttemptCfd",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationAttempt.deinit"
+    },
+    {
+      "address": "0x10022d6e0",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorC16ignoredProcessIDACs5Int32V_tcfC",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.__allocating_init(ignoredProcessID: Swift.Int32) -> ComputerUse.SystemLockScreenPhysicalInputMonitor"
+    },
+    {
+      "address": "0x10022d714",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorC16ignoredProcessIDACs5Int32V_tcfc",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.init(ignoredProcessID: Swift.Int32) -> ComputerUse.SystemLockScreenPhysicalInputMonitor"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorC18monitorCancellable33_9DAB2A3527B23CD9C2557DCB7BE74263LL7Combine03AnyJ0CSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.SystemLockScreenPhysicalInputMonitor.(monitorCancellable in _9DAB2A3527B23CD9C2557DCB7BE74263) : Combine.AnyCancellable?"
+    },
+    {
+      "address": "0x10022e03c",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorC4stopyyF",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.stop() -> ()"
+    },
+    {
+      "address": "0x10022d724",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorC5start02onfG0yyyScMYcc_tF",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.start(onPhysicalInput: @Swift.MainActor () -> ()) -> ()"
+    },
+    {
+      "address": "0x101279c40",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorCMm",
+      "demangled": "metaclass for ComputerUse.SystemLockScreenPhysicalInputMonitor"
+    },
+    {
+      "address": "0x10022e114",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorCfD",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b4408",
+      "symbol": "_$s11ComputerUse36SystemLockScreenPhysicalInputMonitorCfd",
+      "demangled": "ComputerUse.SystemLockScreenPhysicalInputMonitor.deinit"
+    },
+    {
+      "address": "0x1001b48ac",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG13DirectoryPathSSvau",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketDirectoryPath.unsafeMutableAddressor : Swift.String"
+    },
+    {
+      "address": "0x1001b48b8",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG13DirectoryPathSSvgZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketDirectoryPath.getter : Swift.String"
+    },
+    {
+      "address": "0x1011c64e0",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG13DirectoryPathSSvpZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketDirectoryPath : Swift.String"
+    },
+    {
+      "address": "0x1001b48d4",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG4PathSSvau",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketPath.unsafeMutableAddressor : Swift.String"
+    },
+    {
+      "address": "0x1001b48e0",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG4PathSSvgZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketPath.getter : Swift.String"
+    },
+    {
+      "address": "0x1011c64f0",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC07defaultG4PathSSvpZ",
+      "demangled": "static ComputerUse.LockScreenLoginAuthorizationSocketServer.defaultSocketPath : Swift.String"
+    },
+    {
+      "address": "0x10004921c",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC08listenerG033_A9BECBC8AD3A2B033E5E514A1E3650D9LLs5Int32VSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenLoginAuthorizationSocketServer.(listenerSocket in _A9BECBC8AD3A2B033E5E514A1E3650D9) : Swift.Int32?"
+    },
+    {
+      "address": "0x1001b48fc",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC10socketPath05loginF13BrokerFactoryACSS_AA0cdeF8Approver_pyScMYcctcfC",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.__allocating_init(socketPath: Swift.String, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.LockScreenLoginAuthorizationSocketServer"
+    },
+    {
+      "address": "0x1001b497c",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC10socketPath05loginF13BrokerFactoryACSS_AA0cdeF8Approver_pyScMYcctcfc",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.init(socketPath: Swift.String, loginAuthorizationBrokerFactory: @Swift.MainActor () -> ComputerUse.LockScreenLoginAuthorizationApprover) -> ComputerUse.LockScreenLoginAuthorizationSocketServer"
+    },
+    {
+      "address": "0x100047860",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC14listenerSource33_A9BECBC8AD3A2B033E5E514A1E3650D9LLSo23OS_dispatch_source_read_pSgvpfi",
+      "demangled": "variable initialization expression of ComputerUse.LockScreenLoginAuthorizationSocketServer.(listenerSource in _A9BECBC8AD3A2B033E5E514A1E3650D9) : __C.OS_dispatch_source_read?"
+    },
+    {
+      "address": "0x1001b571c",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC4stopyyF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.stop() -> ()"
+    },
+    {
+      "address": "0x1001b49d4",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerC5startyyKF",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.start() throws -> ()"
+    },
+    {
+      "address": "0x101277ee0",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerCMm",
+      "demangled": "metaclass for ComputerUse.LockScreenLoginAuthorizationSocketServer"
+    },
+    {
+      "address": "0x1001b58f0",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerCfD",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.__deallocating_deinit"
+    },
+    {
+      "address": "0x1001b58c4",
+      "symbol": "_$s11ComputerUse40LockScreenLoginAuthorizationSocketServerCfd",
+      "demangled": "ComputerUse.LockScreenLoginAuthorizationSocketServer.deinit"
+    },
+    {
+      "address": "0x100258420",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO11getLocationySo7CGPointVSo0C3RefaFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getLocation(__C.CGEventRef) -> __C.CGPoint"
+    },
+    {
+      "address": "0x1002586dc",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO11setLocation_8locationySo0C3Refa_So7CGPointVtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.setLocation(_: __C.CGEventRef, location: __C.CGPoint) -> ()"
+    },
+    {
+      "address": "0x10025842c",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO12getTimestampys6UInt64VSo0C3RefaFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getTimestamp(__C.CGEventRef) -> Swift.UInt64"
+    },
+    {
+      "address": "0x100258748",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO12setTimestamp_9timestampySo0C3Refa_s6UInt64VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.setTimestamp(_: __C.CGEventRef, timestamp: Swift.UInt64) -> ()"
+    },
+    {
+      "address": "0x100258824",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO12sourceCreate7stateIDSo0C9SourceRefaSgSo0ci5StateH0V_tFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.sourceCreate(stateID: __C.CGEventSourceStateID) -> __C.CGEventSourceRef?"
+    },
+    {
+      "address": "0x1002589e8",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO12tapIsEnabled0E0SbSo13CFMachPortRefa_tFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.tapIsEnabled(tap: __C.CFMachPortRef) -> Swift.Bool"
+    },
+    {
+      "address": "0x1002588d8",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO15tapCreateForPid3pid5place7options16eventsOfInterest8callback8userInfoSo13CFMachPortRefaSgs5Int32V_So0C12TapPlacementVSo0cV7OptionsVs6UInt64Vs9UnmanagedVySo0cT0aGSgs13OpaquePointerV_So0C4TypeVAYSvSgtXCA4_tFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.tapCreateForPid(pid: Swift.Int32, place: __C.CGEventTapPlacement, options: __C.CGEventTapOptions, eventsOfInterest: Swift.UInt64, callback: @convention(c) (Swift.OpaquePointer, __C.CGEventType, __C.CGEventRef, Swift.UnsafeMutableRawPointer?) -> Swift.Unmanaged<__C.CGEventRef>?, userInfo: Swift.UnsafeMutableRawPointer?) -> __C.CFMachPortRef?"
+    },
+    {
+      "address": "0x100258878",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO16sourceFlagsStateySo0cF0VSo0c6SourceG2IDVFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.sourceFlagsState(__C.CGEventSourceStateID) -> __C.CGEventFlags"
+    },
+    {
+      "address": "0x1002582ac",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO19createKeyboardEvent6source10virtualKey7keyDownSo0C3RefaSgSo0c6SourceM0aSg_s6UInt16VSbtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.createKeyboardEvent(source: __C.CGEventSourceRef?, virtualKey: Swift.UInt16, keyDown: Swift.Bool) -> __C.CGEventRef?"
+    },
+    {
+      "address": "0x1002583c0",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO20getIntegerValueField_5fields5Int64VSo0C3Refa_So0cH0VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getIntegerValueField(_: __C.CGEventRef, field: __C.CGEventField) -> Swift.Int64"
+    },
+    {
+      "address": "0x1002584ec",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO20getUnflippedLocationySo7CGPointVSo0C3RefaFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getUnflippedLocation(__C.CGEventRef) -> __C.CGPoint"
+    },
+    {
+      "address": "0x10025866c",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO20setIntegerValueField_5field5valueySo0C3Refa_So0cH0Vs5Int64VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.setIntegerValueField(_: __C.CGEventRef, field: __C.CGEventField, value: Swift.Int64) -> ()"
+    },
+    {
+      "address": "0x100258324",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO22createScrollWheelEvent6source5units10wheelCount6wheel16wheel26wheel3So0C3RefaSgSo0c6SourceP0aSg_So08CGScrollH4UnitVs6UInt32Vs5Int32VA2VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.createScrollWheelEvent(source: __C.CGEventSourceRef?, units: __C.CGScrollEventUnit, wheelCount: Swift.UInt32, wheel1: Swift.Int32, wheel2: Swift.Int32, wheel3: Swift.Int32) -> __C.CGEventRef?"
+    },
+    {
+      "address": "0x1002584f8",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO24keyboardGetUnicodeString_03maxH6Length06actualhJ007unicodeH0ySo0C3Refa_SiSpySiGSgSpys6UInt16VGSgtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.keyboardGetUnicodeString(_: __C.CGEventRef, maxStringLength: Swift.Int, actualStringLength: Swift.UnsafeMutablePointer<Swift.Int>?, unicodeString: Swift.UnsafeMutablePointer<Swift.UInt16>?) -> ()"
+    },
+    {
+      "address": "0x100258570",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO24keyboardSetUnicodeString_12stringLength07unicodeH0ySo0C3Refa_SiSays6UInt16VGtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.keyboardSetUnicodeString(_: __C.CGEventRef, stringLength: Swift.Int, unicodeString: [Swift.UInt16]) -> ()"
+    },
+    {
+      "address": "0x1002585e4",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO4post_3tapySo0C3Refa_So0C11TapLocationVtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.post(_: __C.CGEventRef, tap: __C.CGEventTapLocation) -> ()"
+    },
+    {
+      "address": "0x100258258",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO6create6sourceSo0C3RefaSgSo0c6SourceG0aSg_tFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.create(source: __C.CGEventSourceRef?) -> __C.CGEventRef?"
+    },
+    {
+      "address": "0x100258498",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO7getTypeySo0cF0VSo0C3RefaFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getType(__C.CGEventRef) -> __C.CGEventType"
+    },
+    {
+      "address": "0x1002587c4",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO7setType_4typeySo0C3Refa_So0cF0VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.setType(_: __C.CGEventRef, type: __C.CGEventType) -> ()"
+    },
+    {
+      "address": "0x1002583b4",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO8getFlagsySo0cF0VSo0C3RefaFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.getFlags(__C.CGEventRef) -> __C.CGEventFlags"
+    },
+    {
+      "address": "0x100258660",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO8setFlags_5flagsySo0C3Refa_So0cF0VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.setFlags(_: __C.CGEventRef, flags: __C.CGEventFlags) -> ()"
+    },
+    {
+      "address": "0x1002585f0",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO9postToPid_3pidySo0C3Refa_s5Int32VtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.postToPid(_: __C.CGEventRef, pid: Swift.Int32) -> ()"
+    },
+    {
+      "address": "0x1002588cc",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO9tapCreate0E05place7options16eventsOfInterest8callback8userInfoSo13CFMachPortRefaSgSo0C11TapLocationV_So0cR9PlacementVSo0cR7OptionsVs6UInt64Vs9UnmanagedVySo0cQ0aGSgs13OpaquePointerV_So0C4TypeVAYSvSgtXCA4_tFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.tapCreate(tap: __C.CGEventTapLocation, place: __C.CGEventTapPlacement, options: __C.CGEventTapOptions, eventsOfInterest: Swift.UInt64, callback: @convention(c) (Swift.OpaquePointer, __C.CGEventType, __C.CGEventRef, Swift.UnsafeMutableRawPointer?) -> Swift.Unmanaged<__C.CGEventRef>?, userInfo: Swift.UnsafeMutableRawPointer?) -> __C.CFMachPortRef?"
+    },
+    {
+      "address": "0x100258984",
+      "symbol": "_$s14SystemSoftware10CGEventAPIO9tapEnable0E06enableySo13CFMachPortRefa_SbtFZ",
+      "demangled": "static SystemSoftware.CGEventAPI.tapEnable(tap: __C.CFMachPortRef, enable: Swift.Bool) -> ()"
+    },
+    {
+      "address": "0x10026d5fc",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO010associatedC3IDs03forC0Says6UInt32VGAG_tFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.associatedWindowIDs(forWindow: Swift.UInt32) -> [Swift.UInt32]"
+    },
+    {
+      "address": "0x10026d1a4",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO03getC6Bounds03forC010connection4rectSo7CGErrorVs6UInt32V_s13OpaquePointerVSgSpySo6CGRectVGtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.getWindowBounds(forWindow: Swift.UInt32, connection: Swift.OpaquePointer?, rect: Swift.UnsafeMutablePointer<__C.CGRect>) -> __C.CGError"
+    },
+    {
+      "address": "0x10026d294",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO03setC5Level_03forC010connectionSo7CGErrorVs5Int32V_s6UInt32Vs13OpaquePointerVSgtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.setWindowLevel(_: Swift.Int32, forWindow: Swift.UInt32, connection: Swift.OpaquePointer?) -> __C.CGError"
+    },
+    {
+      "address": "0x10026d228",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO03setC8Location_8locationySo10CGEventRefa_So7CGPointVtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.setWindowLocation(_: __C.CGEventRef, location: __C.CGPoint) -> ()"
+    },
+    {
+      "address": "0x10026d4f4",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO07captureC12ImagesInRect_7options4rect10connectionSaySo10CGImageRefaGSgSays6UInt32VG_AA0cD14CaptureOptionsVSo6CGRectVs13OpaquePointerVSgtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.captureWindowImagesInRect(_: [Swift.UInt32], options: SystemSoftware.WindowServerCaptureOptions, rect: __C.CGRect, connection: Swift.OpaquePointer?) -> [__C.CGImageRef]?"
+    },
+    {
+      "address": "0x10026d120",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO13disableUpdateySo7CGErrorVs13OpaquePointerVSgFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.disableUpdate(Swift.OpaquePointer?) -> __C.CGError"
+    },
+    {
+      "address": "0x10026d1b0",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO13getScreenRect03forC010connection4rectSo7CGErrorVs6UInt32V_s13OpaquePointerVSgSpySo6CGRectVGtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.getScreenRect(forWindow: Swift.UInt32, connection: Swift.OpaquePointer?, rect: Swift.UnsafeMutablePointer<__C.CGRect>) -> __C.CGError"
+    },
+    {
+      "address": "0x10026d13c",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO14reenableUpdateySo7CGErrorVs13OpaquePointerVSgFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.reenableUpdate(Swift.OpaquePointer?) -> __C.CGError"
+    },
+    {
+      "address": "0x10026c0b8",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO16mainConnectionIDs13OpaquePointerVSgyFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.mainConnectionID() -> Swift.OpaquePointer?"
+    },
+    {
+      "address": "0x10026d86c",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO20resolvedCornerRadius03forC012CoreGraphics7CGFloatVSgs6UInt32V_tFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.resolvedCornerRadius(forWindow: Swift.UInt32) -> CoreGraphics.CGFloat?"
+    },
+    {
+      "address": "0x10026c1ec",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO26removeConnectionNotifyProc_8callback5event7contextSo7CGErrorVs13OpaquePointerVSg_ys6UInt32V_SvSgAnOtXCAA0cD5EventOAOtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.removeConnectionNotifyProc(_: Swift.OpaquePointer?, callback: @convention(c) (Swift.UInt32, Swift.UnsafeMutableRawPointer?, Swift.UInt32, Swift.UnsafeMutableRawPointer?) -> (), event: SystemSoftware.WindowServerEvent, context: Swift.UnsafeMutableRawPointer?) -> __C.CGError"
+    },
+    {
+      "address": "0x10026c0f8",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO28registerConnectionNotifyProc_8callback5event7contextSo7CGErrorVs13OpaquePointerVSg_ys6UInt32V_SvSgAnOtXCAA0cD5EventOAOtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.registerConnectionNotifyProc(_: Swift.OpaquePointer?, callback: @convention(c) (Swift.UInt32, Swift.UnsafeMutableRawPointer?, Swift.UInt32, Swift.UnsafeMutableRawPointer?) -> (), event: SystemSoftware.WindowServerEvent, context: Swift.UnsafeMutableRawPointer?) -> __C.CGError"
+    },
+    {
+      "address": "0x10026d494",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO29modifyConnectionNotifications_10connections5Int32VAG_s13OpaquePointerVSgtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.modifyConnectionNotifications(_: Swift.Int32, connection: Swift.OpaquePointer?) -> Swift.Int32"
+    },
+    {
+      "address": "0x10026c17c",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO30requestNotificationsForWindows_7windows5countys13OpaquePointerVSg_SPys6UInt32VGAKtFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.requestNotificationsForWindows(_: Swift.OpaquePointer?, windows: Swift.UnsafePointer<Swift.UInt32>, count: Swift.UInt32) -> ()"
+    },
+    {
+      "address": "0x10026d300",
+      "symbol": "_$s14SystemSoftware15WindowServerSPIO30setCursorUpdatesFromBackgroundySo7CGErrorVSbFZ",
+      "demangled": "static SystemSoftware.WindowServerSPI.setCursorUpdatesFromBackground(Swift.Bool) -> __C.CGError"
+    }
+  ]
+}

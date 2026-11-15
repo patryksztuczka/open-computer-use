@@ -1,0 +1,396 @@
+{
+  "implementation": "open-mcp",
+  "trials": 3,
+  "tasks": [
+    {
+      "trial": 0,
+      "task": "observe",
+      "ms": 89,
+      "success": true,
+      "error": null,
+      "observationChars": 2464,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "set text",
+      "ms": 224,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "raw canvas click",
+      "ms": 272,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "raw canvas drag",
+      "ms": 439,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "raw right click",
+      "ms": 228,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "select-all shortcut and type",
+      "ms": 525,
+      "success": true,
+      "error": null,
+      "observationChars": 2472,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "document scroll",
+      "ms": 244,
+      "success": true,
+      "error": null,
+      "observationChars": 2483,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 0,
+      "task": "clipboard paste",
+      "ms": 453,
+      "success": true,
+      "error": null,
+      "observationChars": 2481,
+      "desktop": {
+        "samples": 145,
+        "foregroundChanges": 0,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 1,
+      "task": "observe",
+      "ms": 86,
+      "success": true,
+      "error": null,
+      "observationChars": 2464,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "set text",
+      "ms": 240,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "raw canvas click",
+      "ms": 278,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "raw canvas drag",
+      "ms": 441,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "raw right click",
+      "ms": 236,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "select-all shortcut and type",
+      "ms": 521,
+      "success": true,
+      "error": null,
+      "observationChars": 2472,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "document scroll",
+      "ms": 231,
+      "success": true,
+      "error": null,
+      "observationChars": 2483,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 1,
+      "task": "clipboard paste",
+      "ms": 450,
+      "success": true,
+      "error": null,
+      "observationChars": 2481,
+      "desktop": {
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code",
+        "samples": 162,
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "episodes": []
+      }
+    },
+    {
+      "trial": 2,
+      "task": "observe",
+      "ms": 87,
+      "success": true,
+      "error": null,
+      "observationChars": 2464,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "set text",
+      "ms": 234,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "raw canvas click",
+      "ms": 271,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "raw canvas drag",
+      "ms": 436,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "raw right click",
+      "ms": 239,
+      "success": true,
+      "error": null,
+      "observationChars": 2469,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "select-all shortcut and type",
+      "ms": 522,
+      "success": true,
+      "error": null,
+      "observationChars": 2472,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "document scroll",
+      "ms": 226,
+      "success": true,
+      "error": null,
+      "observationChars": 2483,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    },
+    {
+      "trial": 2,
+      "task": "clipboard paste",
+      "ms": 449,
+      "success": true,
+      "error": null,
+      "observationChars": 2481,
+      "desktop": {
+        "episodes": [],
+        "initialApp": "com.t3tools.t3code",
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "samples": 160,
+        "currentApp": "com.t3tools.t3code"
+      }
+    }
+  ],
+  "measurement": "Each task measures action delivery plus a fresh observation including a screenshot. App launch, initial warmup and oracle delay are excluded.",
+  "limitations": [
+    "Small custom AppKit fixture, not arbitrary apps",
+    "Native JPEG and open PNG capture settings differ",
+    "Foreground/cursor samples are 20ms; human activity can affect them"
+  ]
+}

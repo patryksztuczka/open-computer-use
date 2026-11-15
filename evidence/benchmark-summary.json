@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-11-13T14:44:19.326Z",
+  "scope": "One custom AppKit fixture on this Mac; three repetitions per scripted implementation; one successful agent pilot per arm.",
+  "implementations": [
+    {
+      "name": "codex-native",
+      "trials": 3,
+      "successes": 24,
+      "total": 24,
+      "tasks": [
+        {
+          "task": "observe",
+          "medianMs": 40,
+          "minMs": 39,
+          "maxMs": 69,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "set text",
+          "medianMs": 891,
+          "minMs": 884,
+          "maxMs": 892,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw canvas click",
+          "medianMs": 538,
+          "minMs": 529,
+          "maxMs": 543,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw canvas drag",
+          "medianMs": 494,
+          "minMs": 487,
+          "maxMs": 496,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw right click",
+          "medianMs": 538,
+          "minMs": 538,
+          "maxMs": 547,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "select-all shortcut and type",
+          "medianMs": 622,
+          "minMs": 619,
+          "maxMs": 627,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "document scroll",
+          "medianMs": 467,
+          "minMs": 448,
+          "maxMs": 472,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "clipboard paste",
+          "medianMs": 668,
+          "minMs": 666,
+          "maxMs": 681,
+          "successes": 3,
+          "total": 3
+        }
+      ],
+      "foregroundChanges": 0,
+      "maxCursorDistance": 0
+    },
+    {
+      "name": "open-mcp",
+      "trials": 3,
+      "successes": 24,
+      "total": 24,
+      "tasks": [
+        {
+          "task": "observe",
+          "medianMs": 87,
+          "minMs": 86,
+          "maxMs": 89,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "set text",
+          "medianMs": 234,
+          "minMs": 224,
+          "maxMs": 240,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw canvas click",
+          "medianMs": 272,
+          "minMs": 271,
+          "maxMs": 278,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw canvas drag",
+          "medianMs": 439,
+          "minMs": 436,
+          "maxMs": 441,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "raw right click",
+          "medianMs": 236,
+          "minMs": 228,
+          "maxMs": 239,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "select-all shortcut and type",
+          "medianMs": 522,
+          "minMs": 521,
+          "maxMs": 525,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "document scroll",
+          "medianMs": 231,
+          "minMs": 226,
+          "maxMs": 244,
+          "successes": 3,
+          "total": 3
+        },
+        {
+          "task": "clipboard paste",
+          "medianMs": 450,
+          "minMs": 449,
+          "maxMs": 453,
+          "successes": 3,
+          "total": 3
+        }
+      ],
+      "foregroundChanges": 0,
+      "maxCursorDistance": 0
+    }
+  ],
+  "agents": [
+    {
+      "arm": "codex-native",
+      "checks": {
+        "input": true,
+        "counter": true,
+        "canvasClicks": true,
+        "drag": true,
+        "rightClick": true,
+        "scroll": true
+      },
+      "success": true,
+      "actual": {
+        "canvas": {
+          "height": 120,
+          "width": 480,
+          "x": 110,
+          "y": 382
+        },
+        "canvasClicks": 2,
+        "canvasDrags": 1,
+        "canvasRights": 1,
+        "canvasWheels": 0,
+        "count": 3,
+        "input": {
+          "height": 30,
+          "width": 480,
+          "x": 110,
+          "y": 587
+        },
+        "pid": 56792,
+        "scroll": {
+          "height": 160,
+          "width": 480,
+          "x": 110,
+          "y": 702
+        },
+        "scrollY": 160,
+        "text": "Agent benchmark ready",
+        "window": {
+          "height": 602,
+          "width": 560,
+          "x": 80,
+          "y": 280
+        },
+        "windowId": 2832
+      },
+      "desktop": {
+        "episodes": [],
+        "samples": 8787,
+        "foregroundChanges": 0,
+        "maxCursorDistance": 0,
+        "initialApp": "com.t3tools.t3code",
+        "currentApp": "com.t3tools.t3code"
+      },
+      "calls": 11,
+      "toolSpanMs": 100039,
+      "setupAt": "2026-11-13T14:36:53.042Z",
+      "scoredAt": "2026-11-13T14:39:48.887Z",
+      "model": "gpt-6.1-sol, inherited xhigh",
+      "assistance": "Supplied window bounds and empirically verified coordinate mapping after the agent requested clarification.",
+      "rejectedCalls": 0
+    },
+    {
+      "arm": "claude-open",
+      "checks": {
+        "input": true,
+        "counter": true,
+        "canvasClicks": true,
+        "drag": true,
+        "rightClick": true,
+        "scroll": true
+      },
+      "success": true,
+      "actual": {
+        "canvas": {
+          "height": 120,
+          "width": 480,
+          "x": 110,
+          "y": 382
+        },
+        "canvasClicks": 2,
+        "canvasDrags": 1,
+        "canvasRights": 1,
+        "canvasWheels": 0,
+        "count": 3,
+        "input": {
+          "height": 30,
+          "width": 480,
+          "x": 110,
+          "y": 587
+        },
+        "pid": 61568,
+        "scroll": {
+          "height": 160,
+          "width": 480,
+          "x": 110,
+          "y": 702
+        },
+        "scrollY": 45,
+        "text": "Agent benchmark ready",
+        "window": {
+          "height": 602,
+          "width": 560,
+          "x": 80,
+          "y": 280
+        },
+        "windowId": 2853
+      },
+      "desktop": {
+        "samples": 1480,
+        "episodes": [],
+        "maxCursorDistance": 0,
+        "foregroundChanges": 0,
+        "currentApp": "com.t3tools.t3code",
+        "initialApp": "com.t3tools.t3code"
+      },
+      "calls": 6,
+      "toolSpanMs": 12372,
+      "setupAt": "2026-11-13T14:42:08.249Z",
+      "scoredAt": "2026-11-13T14:42:37.892Z",
+      "model": "claude-sonnet-5-5, high",
+      "assistance": "Fixed window bounds supplied in initial brief.",
+      "rejectedCalls": 1
+    }
+  ],
+  "limits": [
+    "No general app-compatibility estimate",
+    "No model ranking; native pilot required coordinate clarification",
+    "Different default image formats/resolutions",
+    "20ms desktop sampling can miss shorter transitions",
+    "One earlier Claude attempt was excluded because the Mac was locked before its first UI operation",
+    "Agent call counts include batches and are not primitive action counts"
+  ]
+}

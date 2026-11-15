@@ -1,0 +1,1 @@
+{"started":1794580827851,"finished":1794580827870,"tool":"get_app_state","args":{"app":"dev.opencomputeruse.fixture","diff":true,"screenshot":true,"maxNodes":500,"maxWidth":1440},"isError":true,"error":"SESSION_LOCKED: Unlock the Mac normally. This independent helper does not support Codex's locked-use integration."}

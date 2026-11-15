@@ -1,0 +1,39 @@
+(lldb) target create "/Users/patryksztuczka/.codex/computer-use/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+Current executable set to '/Users/patryksztuczka/.codex/computer-use/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService' (arm64).
+(lldb) disassemble --start-address 0x10026c5e0 --count 35
+SkyComputerUseService`___lldb_unnamed_symbol_10026c5e0:
+SkyComputerUseService[0x10026c5e0] <+0>:   stp    x28, x27, [sp, #-0x60]!
+SkyComputerUseService[0x10026c5e4] <+4>:   stp    x26, x25, [sp, #0x10]
+SkyComputerUseService[0x10026c5e8] <+8>:   stp    x24, x23, [sp, #0x20]
+SkyComputerUseService[0x10026c5ec] <+12>:  stp    x22, x21, [sp, #0x30]
+SkyComputerUseService[0x10026c5f0] <+16>:  stp    x20, x19, [sp, #0x40]
+SkyComputerUseService[0x10026c5f4] <+20>:  stp    x29, x30, [sp, #0x50]
+SkyComputerUseService[0x10026c5f8] <+24>:  add    x29, sp, #0x50
+SkyComputerUseService[0x10026c5fc] <+28>:  sub    sp, sp, #0x280
+SkyComputerUseService[0x10026c600] <+32>:  adrp   x8, 4113
+SkyComputerUseService[0x10026c604] <+36>:  add    x8, x8, #0x9d0            ; type metadata for SystemSoftware.User + 312
+SkyComputerUseService[0x10026c608] <+40>:  adrp   x9, 4113
+SkyComputerUseService[0x10026c60c] <+44>:  add    x9, x9, #0x9d8            ; type metadata for SystemSoftware.User + 320
+SkyComputerUseService[0x10026c610] <+48>:  adrp   x10, 4113
+SkyComputerUseService[0x10026c614] <+52>:  add    x10, x10, #0x9e0          ; type metadata for SystemSoftware.User + 328
+SkyComputerUseService[0x10026c618] <+56>:  adrp   x11, 4113
+SkyComputerUseService[0x10026c61c] <+60>:  add    x11, x11, #0x9e8          ; type metadata for SystemSoftware.User + 336
+SkyComputerUseService[0x10026c620] <+64>:  stp    x8, x9, [x29, #-0xc0]
+SkyComputerUseService[0x10026c624] <+68>:  adrp   x8, 4113
+SkyComputerUseService[0x10026c628] <+72>:  add    x8, x8, #0x9f0            ; type metadata for SystemSoftware.User + 344
+SkyComputerUseService[0x10026c62c] <+76>:  adrp   x9, 4113
+SkyComputerUseService[0x10026c630] <+80>:  add    x9, x9, #0x9f8            ; type metadata for SystemSoftware.User + 352
+SkyComputerUseService[0x10026c634] <+84>:  stp    x10, x11, [x29, #-0xb0]
+SkyComputerUseService[0x10026c638] <+88>:  adrp   x10, 4113
+SkyComputerUseService[0x10026c63c] <+92>:  add    x10, x10, #0xa00          ; type metadata for SystemSoftware.User + 360
+SkyComputerUseService[0x10026c640] <+96>:  adrp   x11, 4113
+SkyComputerUseService[0x10026c644] <+100>: add    x11, x11, #0xa08          ; type metadata for SystemSoftware.User + 368
+SkyComputerUseService[0x10026c648] <+104>: stp    x8, x9, [x29, #-0xa0]
+SkyComputerUseService[0x10026c64c] <+108>: adrp   x8, 4113
+SkyComputerUseService[0x10026c650] <+112>: add    x8, x8, #0xa10            ; type metadata for SystemSoftware.User + 376
+SkyComputerUseService[0x10026c654] <+116>: adrp   x9, 4113
+SkyComputerUseService[0x10026c658] <+120>: add    x9, x9, #0xa18            ; type metadata for SystemSoftware.User + 384
+SkyComputerUseService[0x10026c65c] <+124>: stp    x10, x11, [x29, #-0x90]
+SkyComputerUseService[0x10026c660] <+128>: adrp   x10, 4113
+SkyComputerUseService[0x10026c664] <+132>: add    x10, x10, #0xa20          ; type metadata for SystemSoftware.User + 392
+SkyComputerUseService[0x10026c668] <+136>: adrp   x11, 4113

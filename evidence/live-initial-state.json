@@ -1,0 +1,33 @@
+{
+  "app": "dev.opencomputeruse.fixture",
+  "baseSnapshot": null,
+  "elapsedMs": 31,
+  "isDiff": false,
+  "nodeCount": 19,
+  "pid": 55306,
+  "snapshot": "8DC5EF0A-E215-4DCB-845A-E473FD66191F",
+  "tree": "[0] AXWindow title=\"Open Computer Use Test\" actions=AXRaise frame=80,280,560,602\n [1] AXGroup id=\"test-canvas\" frame=110,382,480,120\n [2] AXStaticText value=\"Canvas clicks: 0 drags: 0 wheels: 0 rights: 0\" id=\"test-canvas-status\" frame=111,331,488,27\n [3] AXTextField value=\"initial text\" id=\"test-input\" actions=AXShowMenu,AXConfirm frame=109,586,482,32\n [4] AXButton title=\"Increment\" id=\"test-increment\" actions=AXPress frame=109,641,152,37\n [5] AXStaticText value=\"Count: 0\" id=\"test-counter\" frame=291,646,198,27\n [6] AXScrollArea actions=AXScrollLeftByPage,AXScrollRightByPage,AXScrollUpByPage,AXScrollDownByPage frame=110,702,480,160\n  [7] AXTextArea value=\"Test line 1\\nTest line 2\\nTest line 3\\nTest line 4\\nTest line 5\\nTest line 6\\nTest line 7\\nTest line 8\\nTest line 9\\nTest line 10\\nTest line 11\\nTest line 12\\nTest line 13\\nTest line 14\\nTest line 15\\nTest line 16\\nTest line 17\\nTest line 18\\nTest line 19\\nTest line 20\\nTest line 21\\nTest line 22\\nTest line 23\\nTest line 24\\nTest line 25\\nTest line 26\\nTest line 27\\nTest line 28\\nTest line 29\\nTest line 30\\nTest line 31\\nTest line 32\\nTest line 33\\nTest line 34\\nTest line 35\\nTest line 36\\nTest line 37\\nTest line 38\\nTest line 39\\nTest line 40\\nTest line 41\\nTest line 42\\nTest line 43\\nTest line 44\\nTest line 45\\nTest line 46\\nTest line 47\\nTest line 48\\nTest line 49\\nTest line 50\\nTest line 51\\nTest line 52\\nTest line 53\\nTest line 54\\nTest line 55\\nTest line 56\\nTest line 57\\nTest line 58\\nTest line 59\\nTest line 60\\nTest line 61\\nTest line 62\\nTest line 63\\nTest line 64\\nTest line 65\\nTest line 66\\nTest line 67\\nTest line 68\\nTest line 69\\nTest line 70\\nTest line 71\\nTest line 72\\nTest line 73\\nTest line 74\\nTest line 75\\nTest line 76\\nTest line 77\\nTest line 78\\nTest line 79\\nTest line 80\" id=\"test-scroll-text\" actions=AXShowMenu frame=110,702,480,1120\n  [8] AXScrollBar value=\"0\" frame=572,701,19,162\n   [9] AXValueIndicator value=\"0\" frame=581,705,6,26\n   [10] AXButton actions=AXPress frame=573,702,0,0\n   [11] AXButton actions=AXPress frame=573,702,0,0\n   [12] AXButton actions=AXPress frame=581,731,6,128\n   [13] AXButton actions=AXPress frame=581,705,6,0\n [14] AXButton actions=AXPress frame=88,288,16,16\n [15] AXButton actions=AXPress,AXZoomWindow,AXShowMenu frame=134,288,16,16\n  [16] AXGroup frame=135,289,14,14\n [17] AXButton actions=AXPress frame=111,288,16,16\n [18] AXStaticText value=\"Open Computer Use Test\" frame=162,288,166,16",
+  "truncated": false,
+  "windows": [
+    {
+      "bounds": {
+        "Height": 500,
+        "Width": 500,
+        "X": 0,
+        "Y": 482
+      },
+      "id": 2779,
+      "title": ""
+    },
+    {
+      "bounds": {
+        "Height": 602,
+        "Width": 560,
+        "X": 80,
+        "Y": 280
+      },
+      "id": 2778,
+      "title": "Open Computer Use Test"
+    }
+  ]
+}

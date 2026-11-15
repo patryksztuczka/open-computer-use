@@ -1,0 +1,10 @@
+import { spawn } from 'node:child_process';
+import { writeFile } from 'node:fs/promises';
+import { root, startFixture } from './fixture.mjs';
+const trial = Number(process.argv[2] ?? 0);
+const seed = await startFixture();
+const witnessPath = `${root}/evidence/codex-native-witness-${trial}.json`;
+const witness = spawn(`${root}/build/DesktopWitness`, [witnessPath], { stdio: 'ignore', detached: true });
+witness.unref();
+await writeFile(`${root}/evidence/native-trial-context.json`, JSON.stringify({trial,seed,witnessPid:witness.pid,witnessPath}));
+console.log(JSON.stringify({trial,pid:seed.pid,witnessPid:witness.pid}));

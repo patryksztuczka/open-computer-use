@@ -1,0 +1,59 @@
+{
+  "arm": "claude-open",
+  "checks": {
+    "input": true,
+    "counter": true,
+    "canvasClicks": true,
+    "drag": true,
+    "rightClick": true,
+    "scroll": true
+  },
+  "success": true,
+  "actual": {
+    "canvas": {
+      "height": 120,
+      "width": 480,
+      "x": 110,
+      "y": 382
+    },
+    "canvasClicks": 2,
+    "canvasDrags": 1,
+    "canvasRights": 1,
+    "canvasWheels": 0,
+    "count": 3,
+    "input": {
+      "height": 30,
+      "width": 480,
+      "x": 110,
+      "y": 587
+    },
+    "pid": 61568,
+    "scroll": {
+      "height": 160,
+      "width": 480,
+      "x": 110,
+      "y": 702
+    },
+    "scrollY": 45,
+    "text": "Agent benchmark ready",
+    "window": {
+      "height": 602,
+      "width": 560,
+      "x": 80,
+      "y": 280
+    },
+    "windowId": 2853
+  },
+  "desktop": {
+    "samples": 1480,
+    "episodes": [],
+    "maxCursorDistance": 0,
+    "foregroundChanges": 0,
+    "currentApp": "com.t3tools.t3code",
+    "initialApp": "com.t3tools.t3code"
+  },
+  "calls": 6,
+  "toolSpanMs": 12372,
+  "setupAt": "2026-11-13T14:42:08.249Z",
+  "scoredAt": "2026-11-13T14:42:37.892Z"
+}

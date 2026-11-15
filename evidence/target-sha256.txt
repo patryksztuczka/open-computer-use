@@ -1,0 +1,1 @@
+1a268283d5a016751ac037dd670d4086534eb1a66d300bdc7c8ca0c7007d4c51  /Users/patryksztuczka/.codex/computer-use/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService

@@ -25,10 +25,12 @@ Values are medians in milliseconds; lower is better. Codex was faster at observa
 
 We also gave each agent a single run of a six-step task on the same app (type text, set a count, click, drag, right-click, scroll). Neither agent could read the app's source or its state file:
 
-| Agent and interface | Outcomes | Interface calls | First to last tool call |
-| --- | --- | ---: | ---: |
-| Codex, native computer use | 6/6 | 11 | 100.0 s |
-| Claude Sonnet 5.5, Open Computer Use MCP | 6/6 | 6 | 12.4 s |
+| Agent and interface | Model | Outcomes | Interface calls | First to last tool call |
+| --- | --- | --- | ---: | ---: |
+| Codex, native computer use | gpt-6.1-sol, xhigh reasoning* | 6/6 | 11 | 100.0 s |
+| Claude Code, Open Computer Use MCP | claude-sonnet-5-5, high effort | 6/6 | 6 | 12.4 s |
+
+\* Inherited from the parent Codex session. The agent's own context did not expose the exact model ID. The Claude model was reported by the provider.
 
 The agent times include model reasoning, and Codex had to ask a question about coordinates along the way. Treat them as a smoke test, not a speed ranking of models. These results come from one test app on one Mac, not from general desktop use. Method, raw ranges and caveats are in [the benchmark report](docs/benchmark.md).
 

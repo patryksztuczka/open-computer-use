@@ -4,6 +4,34 @@ A local, MIT-licensed macOS computer-use MCP. Other agents can read app accessib
 
 This is a tested prototype, not a complete reproduction of Codex. It targets macOS 14+ and an unlocked desktop. The expanded native fixture verifies background raw clicks, right-clicks, canvas dragging, wheel scrolling, focused keyboard input, Select All, text selection, and plain-text paste without taking the foreground or moving the physical cursor. Arbitrary-app reliability still needs broader testing.
 
+## Compared with Codex computer use
+
+We ran the same eight tasks against a custom AppKit test app with Open Computer Use and with the computer use built into Codex, three fresh runs each. Both passed **24 of 24 checks**. In every run, an independent process sampling every 20 ms saw no change to the foreground app and no physical cursor movement.
+
+![Median time per task, action plus a fresh screenshot observation, Codex native versus Open MCP](evidence/tool-latency.png)
+
+| Task (action + fresh screenshot) | Codex native, ms | Open MCP, ms |
+| --- | ---: | ---: |
+| Observe | **40** | 87 |
+| Set text | 891 | **234** |
+| Raw canvas click | 538 | **272** |
+| Raw canvas drag | 494 | **439** |
+| Raw right click | 538 | **236** |
+| Select-all shortcut and type | 622 | **522** |
+| Document scroll | 467 | **231** |
+| Plain-text paste | 668 | **450** |
+
+Values are medians in milliseconds; lower is better. Codex was faster at observation alone. Open Computer Use was faster at each action followed by an observation. Each side used its default screenshot format (Codex JPEG, ours PNG at a different resolution), so this compares shipped defaults rather than normalized image capture.
+
+We also gave each agent a single run of a six-step task on the same app (type text, set a count, click, drag, right-click, scroll). Neither agent could read the app's source or its state file:
+
+| Agent and interface | Outcomes | Interface calls | First to last tool call |
+| --- | --- | ---: | ---: |
+| Codex, native computer use | 6/6 | 11 | 100.0 s |
+| Claude Sonnet 5.5, Open Computer Use MCP | 6/6 | 6 | 12.4 s |
+
+The agent times include model reasoning, and Codex had to ask a question about coordinates along the way. Treat them as a smoke test, not a speed ranking of models. These results come from one test app on one Mac, not from general desktop use. Method, raw ranges and caveats are in [the benchmark report](docs/benchmark.md).
+
 ## Run
 
 Requires Node 22+ and Xcode Command Line Tools with a macOS SDK.
@@ -140,7 +168,7 @@ Remaining gaps include broad app compatibility, verified rich paste, browser DOM
 
 Read [the benchmark report](docs/benchmark.md) for the current comparison, [the original investigation](docs/investigation.md) for Codex evidence, and [the live test results](evidence/live-test.json) for the latest verification. The source is MIT-licensed. Third-party investigation artifacts and symbol names retain their original ownership; the MIT license grants no rights to Codex binaries.
 
-## Benchmark
+## Reproducing the benchmark
 
 The controlled comparison uses three fresh-fixture trials per implementation, eight tasks per trial, and an independent fixture state file to score outcomes. A separate process samples foreground app and physical cursor position every 20ms. Tool measurements include the action and a fresh screenshot observation, and exclude launch, initial warmup, and oracle-read delay. The native side uses the installed Codex service through its supported trusted Node REPL. The open side uses the actual stdio MCP client.
 
